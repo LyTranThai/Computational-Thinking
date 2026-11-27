@@ -1,0 +1,7 @@
+1
+00:00:00,000 --> 00:00:03,080
+Welcome to CS252 Computational Thinking.
+
+2
+00:00:04,120 --> 00:00:06,380
+Today we discuss speech to text architecture.

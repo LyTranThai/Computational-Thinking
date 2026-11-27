@@ -1,0 +1,1711 @@
+1
+00:00:03,420 --> 00:00:07,000
+Good day and welcome to Colts 3rd quarter 2020 earnings conference call.
+
+2
+00:00:07,120 --> 00:00:10,940
+Today's call is being recorded at the time for opening remarks and introductions.
+
+3
+00:00:11,220 --> 00:00:13,140
+I'd like to turn the call over to Mr. Drew Anderson.
+
+4
+00:00:13,380 --> 00:00:15,360
+Please go ahead.
+
+5
+00:00:16,220 --> 00:00:16,540
+Thank you.
+
+6
+00:00:16,620 --> 00:00:20,800
+Good morning and welcome to the Colts conference call to review the company's results
+
+7
+00:00:20,800 --> 00:00:23,260
+for the 3rd quarter of fiscal 2020.
+
+8
+00:00:24,460 --> 00:00:28,940
+As we start, let me state that this morning's call will contain forward-looking statements
+
+9
+00:00:28,940 --> 00:00:33,200
+about the business, financial condition, and prospects of the company.
+
+10
+00:00:34,080 --> 00:00:38,860
+Forward-looking statements or statements that include projections, expectations, or beliefs
+
+11
+00:00:38,860 --> 00:00:43,600
+about future events or results or otherwise or not statements of historical fact.
+
+12
+00:00:44,380 --> 00:00:49,280
+The actual performance of the company could differ materially from that indicated by the forward-looking
+
+13
+00:00:49,280 --> 00:00:52,420
+statements because of various risks and uncertainties.
+
+14
+00:00:52,880 --> 00:00:58,060
+These risks and uncertainties are described in our regular SEC filings, including the company's
+
+15
+00:00:58,060 --> 00:01:01,600
+recent filings on Form 10K and Form 10Q.
+
+16
+00:01:02,480 --> 00:01:07,200
+You are caution not to place undue reliance on forward-looking statements made today, and each
+
+17
+00:01:07,200 --> 00:01:09,680
+such statement speaks only as up-to-date.
+
+18
+00:01:10,200 --> 00:01:14,240
+We undertake no obligation to update or to revise forward-looking statements.
+
+19
+00:01:15,440 --> 00:01:19,880
+In addition, during this call, the company will be discussing non-gap financial measurements.
+
+20
+00:01:20,620 --> 00:01:25,260
+A reconciliation of these non-gap financial measurements to the most directly comparable
+
+21
+00:01:25,260 --> 00:01:31,720
+gap financial measurement is included as a schedule to the company's 8K filed yesterday
+
+22
+00:01:32,200 --> 00:01:35,880
+and posted on the company's website at colp.com.
+
+23
+00:01:36,600 --> 00:01:41,660
+A slide presentation with supporting summary financial information is also available on the
+
+24
+00:01:41,660 --> 00:01:44,380
+company's website as part of the webcast today.
+
+25
+00:01:45,260 --> 00:01:50,000
+With respect to certain forward-looking, free cash flow information, the comparable gap
+
+26
+00:01:50,000 --> 00:01:55,160
+and reconciling information is not available without unreasonable effort, and that significant
+
+27
+00:01:55,160 --> 00:02:01,280
+is similar to the significance of the historical free cash flow information which is available
+
+28
+00:02:01,280 --> 00:02:05,320
+in the 8K filed yesterday and posted on the company's website.
+
+29
+00:02:06,620 --> 00:02:10,360
+I will now turn the call over to Iscolp, Chief Executive Officer.
+
+30
+00:02:10,800 --> 00:02:11,880
+Please go ahead, sir.
+
+31
+00:02:13,340 --> 00:02:14,120
+Good morning.
+
+32
+00:02:14,480 --> 00:02:15,840
+And thank you for joining us today.
+
+33
+00:02:16,620 --> 00:02:20,600
+I would like to welcome to the call quarterly conference call with analysts and investors.
+
+34
+00:02:21,300 --> 00:02:25,960
+With me on the call today, Kim Bowling, Chief Financial Officer of Colp and Boyd Charlie,
+
+35
+00:02:26,620 --> 00:02:28,140
+President of our Post-II Faber's Business.
+
+36
+00:02:28,940 --> 00:02:32,800
+We also have Frank Saxon, Executive Chairman of the company, whose talent and remotely.
+
+37
+00:02:34,320 --> 00:02:38,020
+I will now bring you the call, some brief comments, and Kim will then review the financial
+
+38
+00:02:38,020 --> 00:02:39,080
+results for the quarter.
+
+39
+00:02:40,160 --> 00:02:43,660
+I will then update you on the strategic actions in each of our operating segments.
+
+40
+00:02:44,460 --> 00:02:48,360
+And then after that, Kim will review our fourth quarter fiscal 2020 business outlook.
+
+41
+00:02:49,060 --> 00:02:50,940
+We will then be happy to take any questions.
+
+42
+00:02:52,680 --> 00:02:56,320
+Before I would again my comments on our third quarter results, I would like to first address
+
+43
+00:02:56,320 --> 00:03:01,160
+our thoughts regarding the coronavirus and any impact to our current supply chain.
+
+44
+00:03:02,300 --> 00:03:06,640
+Currently, call does not seem significant impact from the virus in any of our businesses.
+
+45
+00:03:07,420 --> 00:03:11,900
+And our post-II Faber's Business, our Colp Channel location is operating in the normal levels,
+
+46
+00:03:12,460 --> 00:03:14,480
+but virtually all employees are reporting to work.
+
+47
+00:03:15,220 --> 00:03:20,840
+We've also built a stable, long-term supply basin, China, and we work with vendors who favor
+
+48
+00:03:20,840 --> 00:03:23,480
+call due to our strong trusted relationship.
+
+49
+00:03:24,960 --> 00:03:29,240
+We've experienced minimal delays as most of our suppliers have backed nearly full output,
+
+50
+00:03:29,880 --> 00:03:31,960
+and continued to prioritize our production.
+
+51
+00:03:33,640 --> 00:03:39,320
+We've also relook at a considerable amount of our cut and so production to two facilities we work with and be at non.
+
+52
+00:03:40,300 --> 00:03:44,160
+Likewise, in both our mattress fabrics and home accessories business,
+
+53
+00:03:44,920 --> 00:03:50,300
+we are not currently experiencing any delays in Asia, and we also have significant alternative locations
+
+54
+00:03:50,300 --> 00:03:58,320
+for production as needed. This includes production or source and capabilities in the US, Canada, Haiti, Vietnam,
+
+55
+00:03:58,740 --> 00:04:04,260
+and Turkey. While we cannot predict whether the virus will have any negative impact on consumer confidence
+
+56
+00:04:04,260 --> 00:04:10,720
+and US consumer market, we believe our solid and stable supply chain and our global platform
+
+57
+00:04:10,720 --> 00:04:15,260
+supports our ability to manage any disruption created by the outbreak.
+
+58
+00:04:16,420 --> 00:04:21,640
+Now, it turns to a third quarter results. As previously announced, I results for the quarter
+
+59
+00:04:21,640 --> 00:04:25,780
+reflective movement expected sales, particularly in our core business segments.
+
+60
+00:04:26,720 --> 00:04:31,120
+While several external factors affected our results for the third quarter, we believe
+
+61
+00:04:31,120 --> 00:04:36,400
+the fall for the well-position for the medium and long term. Our global platform is reactive,
+
+62
+00:04:37,100 --> 00:04:43,060
+and is a distinct competitive advantage for the company providing the ability to quickly respond to changing market dynamics.
+
+63
+00:04:44,460 --> 00:04:48,080
+We also benefit from significant synergies across our business segments
+
+64
+00:04:48,080 --> 00:04:54,500
+that are fostering collaboration and product development and allow us to better serve our customers in all markets.
+
+65
+00:04:55,840 --> 00:05:00,340
+Above all, we remain focused on innovation and creative designs in all of our businesses
+
+66
+00:05:00,340 --> 00:05:05,340
+and we are confident in our product driven strategy and the ability to meet the changing demand
+
+67
+00:05:05,340 --> 00:05:11,440
+of a diverse customer base. Throughout fiscal 2020, we have maintained our position
+
+68
+00:05:11,440 --> 00:05:14,460
+at the trusted supplier of fabrics for a global marketplace.
+
+69
+00:05:15,620 --> 00:05:20,300
+Importantly, we have the financial strength to support and execute our strategies
+
+70
+00:05:20,300 --> 00:05:25,500
+and continue returning funds to our shareholders. We look forward to the opportunity to head
+
+71
+00:05:25,500 --> 00:05:31,640
+for the remainder of fiscal 2020 and beyond. On our turn, the call over to Ken, who will
+
+72
+00:05:31,640 --> 00:05:33,020
+review financial results for the quarter.
+
+73
+00:05:33,320 --> 00:05:38,060
+Thank you. As mentioned earlier on the call, we have posted slide presentations to our investor
+
+74
+00:05:38,060 --> 00:05:43,800
+relations website that cover key performance measures. We have also posted our cap on allocation strategy.
+
+75
+00:05:44,620 --> 00:05:49,060
+Here are the financial highlights for the third quarter. Net sales was 72 million down
+
+76
+00:05:49,060 --> 00:05:54,540
+6.8% compared with the prior year period. On a pre-tax gap base, who is the company
+
+77
+00:05:54,540 --> 00:06:00,640
+reported in Net loss of 5.1 million, compared with a pre-tax income of 4.3 million for the third
+
+78
+00:06:00,640 --> 00:06:06,840
+quarter of last year. As previously disclosed a few weeks ago on February 18, the results for the
+
+79
+00:06:06,840 --> 00:06:12,540
+third quarter of the current fiscal year include a reversal of a 6.1 million reported contingent
+
+80
+00:06:12,540 --> 00:06:24,520
+earned out liability as well as non-cash impairment charges of 13.6 million related to the
+
+81
+00:06:24,520 --> 00:06:30,660
+excluded net charge adjusted pre-tax income non-gap was 2.4 million for the third quarter of
+
+82
+00:06:30,660 --> 00:06:35,500
+this fiscal year. The financial results for the third quarter of last fiscal year included
+
+83
+00:06:35,500 --> 00:06:41,840
+approximately 769,000 in restructuring and related charges and credits. Another non-requering
+
+84
+00:06:41,840 --> 00:06:46,900
+items do mostly to the closure of the company's Anderson South Carolina Production Facility.
+
+85
+00:06:47,800 --> 00:06:52,300
+Expluding this net charge, pre-tax income for the third quarter of last year was 5 million.
+
+86
+00:06:52,920 --> 00:06:58,880
+Net loss attributed to the quote, Aunt Cherhoard, was $58,000 for zero-sense per deluteage
+
+87
+00:06:58,880 --> 00:07:04,600
+share for the third quarter, compared with net income of 3.2 million or 25 cents per deluteage
+
+88
+00:07:04,600 --> 00:07:09,660
+share for the prior year period. The result of the third quarter of both fiscal years include
+
+89
+00:07:09,660 --> 00:07:15,280
+the respective charges and restructuring related credits I just noted. The affected income
+
+90
+00:07:15,280 --> 00:07:21,800
+tax rate was 19% for the third quarter and 142.8% for the United States period for this fiscal
+
+91
+00:07:21,800 --> 00:07:27,040
+year. The company's high affected income tax rate for the United States period reflects these
+
+92
+00:07:27,040 --> 00:07:33,660
+significant decline in the company's projected annual consolidated tax income, particularly in the
+
+93
+00:07:33,660 --> 00:07:39,380
+U.S., which includes the income tax effects of the asset impairment charges previously discussed
+
+94
+00:07:39,380 --> 00:07:44,560
+as well as the mix of consolidated tax income that has earned by the company's foreign
+
+95
+00:07:44,560 --> 00:07:51,100
+operations located in China and Canada that have higher income rates in relation to the U.S.
+
+96
+00:07:52,060 --> 00:07:57,760
+The current mix of tax income has led to a significant increase in the affected income tax rate
+
+97
+00:07:57,760 --> 00:08:04,980
+that is associated with our global, intangible, low tax income or guilty tax, which represents
+
+98
+00:08:04,980 --> 00:08:11,640
+a U.S. income tax on foreign earnings. Importantly, income taxes incurred in the U.S. on a cash
+
+99
+00:08:11,640 --> 00:08:17,900
+basis for fiscal 2020 are expected to be minimal due to the projected utilization of the company's
+
+100
+00:08:17,900 --> 00:08:23,800
+U.S. federal net operating law period towards an immediate expense of U.S. capital expenditures.
+
+101
+00:08:25,020 --> 00:08:29,580
+Looking ahead to the rest of this fiscal year, we estimate that our consolidated effective
+
+102
+00:08:29,580 --> 00:08:37,000
+income tax rate will remain high and be in the 120% to 130% range based on the fact we know today
+
+103
+00:08:37,000 --> 00:08:43,120
+and is affected by the factors noted above. Notably, the U.S. Treasury Department and Internal
+
+104
+00:08:43,120 --> 00:08:49,220
+Revenue Service have issued newly proposed regulations that if and when enacted and if and
+
+105
+00:08:49,220 --> 00:08:54,580
+act of the proposed could provide us with some relief from the guilty tax under the proposed guilty
+
+106
+00:08:54,580 --> 00:09:01,800
+tax exceptional election, beginning of fiscal 2021 or later, substitute the timing of enactment
+
+107
+00:09:01,800 --> 00:09:07,400
+and substitute any determination by the U.S. Treasury Department and IRS that the exception
+
+108
+00:09:07,400 --> 00:09:14,280
+should apply retroactive retroactive. The proposed guilty tax high tax exception election
+
+109
+00:09:14,280 --> 00:09:18,420
+is not available onto the proposed regulations or finalized ineffective.
+
+110
+00:09:19,640 --> 00:09:25,760
+If the proposed guilty tax exception election is an act of proposed and becomes effective for
+
+111
+00:09:25,760 --> 00:09:32,900
+our fiscal 2021 year and assuming we do not have non-recurring charges or impairments that would
+
+112
+00:09:32,900 --> 00:09:38,680
+reduce our pre-task income, then based on current assumptions, we would estimate our tax rate
+
+113
+00:09:38,680 --> 00:09:48,400
+for fiscal 2021 to be in the range of 35 to 50%. However, let me stress that there are a lot of
+
+114
+00:09:48,400 --> 00:09:53,760
+factors in the many factors I've discussed previously so this estimate could change.
+
+115
+00:09:55,620 --> 00:09:59,720
+Trailing 12 months of justice, Badaa as of the end of the third quarter of this fiscal year was
+
+116
+00:09:59,720 --> 00:10:06,820
+19.6 million or 6.7% of sales. Can solidate return on capital for the Trailing 12 month period
+
+117
+00:10:06,820 --> 00:10:13,980
+with 8.7%. Now let's take a look at our business segments. For the mattress fabric segment,
+
+118
+00:10:13,980 --> 00:10:19,500
+sales with 33.1 million down 7.4% compared to last year's third quarter.
+
+119
+00:10:20,220 --> 00:10:24,980
+Operating income for the quarter was 1.8 million compared with 3.2 million a year ago
+
+120
+00:10:24,980 --> 00:10:31,740
+with an operating income margin of 5.4% compared with 9% a year ago. The operating performance
+
+121
+00:10:31,740 --> 00:10:36,920
+was primarily affected by lower than expected sales return on capital for the Trelling 12 month
+
+122
+00:10:36,920 --> 00:10:43,240
+period for mattress fabrics was 14.1%. For the opposed your fabric segment, sales for the third
+
+123
+00:10:43,240 --> 00:10:51,000
+quarter with 35 million down 5.7% over the prior year, which prior year was a strong, a very strong
+
+124
+00:10:51,000 --> 00:10:56,200
+quarter of sales performance that was possibly affected by advanced customer purchases in
+
+125
+00:10:56,200 --> 00:11:02,380
+anticipation of additional tariffs. Operating income for the quarter was 3 million compared with 3.8
+
+126
+00:11:02,380 --> 00:11:09,160
+million a year ago with operating income margin of 8.7% compared with 10.2% a year ago.
+
+127
+00:11:09,160 --> 00:11:14,560
+We are pleased with the 8.7% margin this year, given that it was achieved during the quarter
+
+128
+00:11:14,560 --> 00:11:20,700
+with the Chinese New York shutdown occurred. Return on capital for the Trelling 12 month period for
+
+129
+00:11:20,700 --> 00:11:27,080
+the opposed your 7.7 continues to be impressive coming in at 54%. The home accessory segment,
+
+130
+00:11:27,120 --> 00:11:31,660
+which includes our e-commerce and finished profit business offering bed in a set of streets and home
+
+131
+00:11:31,660 --> 00:11:37,920
+goods, reported 3.9 million sales to the third quarter compared with 4.4 million a year ago.
+
+132
+00:11:37,920 --> 00:11:42,780
+Operating off for the quarter was 181,000, which reflects continuous differential
+
+133
+00:11:42,780 --> 00:11:50,120
+improvement from the $350,000 off experience in the second quarter and the $535,000 off experience
+
+134
+00:11:50,120 --> 00:11:56,020
+in the first quarter. We will comment more on operating performance later on. Here are the
+
+135
+00:11:56,020 --> 00:12:02,040
+Valecie highlights. We reported 34.8 million total cash and investment and outstanding barren's
+
+136
+00:12:03,080 --> 00:12:10,060
+925,000 for a net cash position of 33.9 million. For the first 9 months of this fiscal year,
+
+137
+00:12:10,260 --> 00:12:16,160
+we incur 4.1 million capital expenditures. We return 4.5 million to shareholders and regular
+
+138
+00:12:16,160 --> 00:12:20,660
+40 dividends and share repurchases through the third quarter of this fiscal year.
+
+139
+00:12:21,760 --> 00:12:27,940
+We had negative cash flow from operations and negative free cash flow of 519,000 and 4.7 million
+
+140
+00:12:27,940 --> 00:12:32,940
+respectively for the first months of this fiscal year, we did primarily to the timing of payments
+
+141
+00:12:32,940 --> 00:12:38,480
+and advance of Chinese New Year's set-dance and highly unexpected inventory, mostly in our
+
+142
+00:12:38,480 --> 00:12:43,680
+mattress fabrics business. This compared with positive cash flow from operations and positive
+
+143
+00:12:43,680 --> 00:12:49,720
+free cash flow of 8.1 million and 5.9 million respectively for the prior year period.
+
+144
+00:12:50,560 --> 00:12:54,280
+With better working capital performance, including better management of inventory,
+
+145
+00:12:54,280 --> 00:12:59,740
+we expect cash flow from operations and free cash flow to improve significantly in the fourth
+
+146
+00:12:59,740 --> 00:13:05,860
+quarter of this fiscal year. The company repurchases 56,000 shares of our common stock during
+
+147
+00:13:05,860 --> 00:13:10,780
+the third quarter of this year and repurchases approximately 86,000 additional shares through
+
+148
+00:13:10,780 --> 00:13:16,240
+March 4. Leaving 3.3 million available under the previous share repurchase program.
+
+149
+00:13:17,720 --> 00:13:22,260
+As reporting our press release, our board has approved an increase in our share repurchase
+
+150
+00:13:22,260 --> 00:13:28,660
+organization back to 5 million. Shares may be repurchased at the company's discretion from time to
+
+151
+00:13:28,660 --> 00:13:33,800
+time in the open market or in probably negotiating transactions. We will continue to consider
+
+152
+00:13:33,800 --> 00:13:38,520
+opportunities to refer to shares that are priced to reflects a discount to our calculated
+
+153
+00:13:38,520 --> 00:13:43,700
+intrinsic value for share. However, as highlighted in our capital allocation strategy,
+
+154
+00:13:44,000 --> 00:13:50,020
+which is posted in the best relations section of our website, we remain focused on a very
+
+155
+00:13:50,020 --> 00:13:55,480
+little approach to capital allocation, including maintaining a strong balance sheet and solid
+
+156
+00:13:55,480 --> 00:14:00,320
+cash position, particularly given the current uncertainty in the global business environment.
+
+157
+00:14:01,000 --> 00:14:03,380
+With that, I'll turn the call back over to you.
+
+158
+00:14:04,140 --> 00:14:08,920
+Thanks, Ken. Let me start with the match of Spavix segment. Our match of Spavix sales
+
+159
+00:14:08,920 --> 00:14:13,380
+will lower than anticipated for the third quarter of the year. As we were pressured by
+
+160
+00:14:13,380 --> 00:14:18,120
+more than expected, we will pressure more than expected from holiday shutdowns and continue
+
+161
+00:14:18,120 --> 00:14:22,940
+industry weakness for our legacy business customers. Match of scrubbers have become an
+
+162
+00:14:22,940 --> 00:14:27,420
+increasingly important part of our business and losing multiple productive weeks for a
+
+163
+00:14:27,420 --> 00:14:32,900
+class cover operations in Haiti and also in China, called the more significant impact when
+
+164
+00:14:32,900 --> 00:14:38,560
+combined with softness in our legacy business. Also, the anti-dupping measures relating to low
+
+165
+00:14:38,560 --> 00:14:43,840
+price, mattress imports from China have not yet provided a relief expected for the domestic
+
+166
+00:14:43,840 --> 00:14:48,680
+mattress industry. In spite of these challenges, we can see the manager of business with a
+
+167
+00:14:48,680 --> 00:14:54,480
+relentless focus on creative designs, innovative products, and exceptional service. Our global
+
+168
+00:14:54,480 --> 00:14:58,500
+platform supports these efforts with efficient production and distribution capabilities
+
+169
+00:14:58,500 --> 00:15:03,940
+that provide a full complement of mattress fabrics and some covers with the flexibility
+
+170
+00:15:03,940 --> 00:15:10,020
+to adapt to evolving customer needs. We are strengthened by our existing manufacturing operations
+
+171
+00:15:10,020 --> 00:15:17,700
+in the U.S., Canada, Haiti, China and our source in platform and Turkey. We expect to add
+
+172
+00:15:17,700 --> 00:15:22,460
+fabric production capabilities in Vietnam this calendar year, and we are also expanding our
+
+173
+00:15:22,460 --> 00:15:27,340
+stone cover production capabilities in Haiti with a new building and additional equipment.
+
+174
+00:15:28,600 --> 00:15:31,660
+We believe these expansions will enhance our abilities to serve customers.
+
+175
+00:15:32,920 --> 00:15:37,500
+Further, while the domestic disruption from low price mattress imports appears to be continuing,
+
+176
+00:15:37,500 --> 00:15:43,440
+is a result of many imports moving from China, now to other countries. We believe our strong
+
+177
+00:15:43,440 --> 00:15:49,040
+global platform for fabric and cover thin Asia has us well positioned to capture market share
+
+178
+00:15:49,040 --> 00:15:54,060
+with imported mattresses going forward. Additionally, while the holiday shutdowns
+
+179
+00:15:54,060 --> 00:15:58,800
+disrupted our class operations in Haiti and China during the third quarter, we are pleased
+
+180
+00:15:58,800 --> 00:16:03,880
+with the continued growth of our sewn mattress cover business. The mansions from mattress
+
+181
+00:16:03,880 --> 00:16:08,700
+covers remains favorable, especially for the growing box bedding space, and we continue to
+
+182
+00:16:08,700 --> 00:16:14,760
+develop fresh products with both new and existing customers. With sewn cover production capabilities
+
+183
+00:16:14,760 --> 00:16:21,420
+now in the U.S., Haiti and Asia, we have a very strong platform that allows us to maximize our
+
+184
+00:16:21,420 --> 00:16:27,400
+full supply chain potential from fabric to finished covers. We continue to invest in design and
+
+185
+00:16:27,400 --> 00:16:31,940
+marketing capabilities with our latest technologies to improve the customer experience and
+
+186
+00:16:31,940 --> 00:16:38,200
+each market with new digital tools and project management software. We are very pleased with
+
+187
+00:16:38,200 --> 00:16:44,360
+initial customer response to our new 3D mapping and rendering capabilities, which is being marketed
+
+188
+00:16:44,360 --> 00:16:50,380
+as read.imagined, called confessions. This reflects a spirit of innovation in our mattress
+
+189
+00:16:50,380 --> 00:16:56,840
+fabric business. We are also enhancing our service platform as part of our ongoing efforts to
+
+190
+00:16:56,840 --> 00:17:02,320
+more responsive to customer demand with shorter lead times, and we are implementing a new inventory
+
+191
+00:17:02,320 --> 00:17:08,180
+management process which we believe will drive greater control. I'm especially pleased with Sandy Brown,
+
+192
+00:17:08,320 --> 00:17:14,860
+our long-time CFO in the mattress fabric segment is now present at the division. Having worked with
+
+193
+00:17:14,860 --> 00:17:21,200
+Sandy for over 20 years on the continent, she has the experience, expertise, and division to lead
+
+194
+00:17:21,200 --> 00:17:26,420
+this business as we strive to operate our strong platform in the most efficient manner.
+
+195
+00:17:27,680 --> 00:17:31,020
+Looking ahead, there are many opportunities to advance our position as a leading provider
+
+196
+00:17:31,020 --> 00:17:36,100
+of mattress fabrics and sun covers. We believe we will benefit from our recent and ongoing
+
+197
+00:17:36,100 --> 00:17:41,560
+efforts to further act design and service capabilities with advanced technologies that support
+
+198
+00:17:41,560 --> 00:17:47,800
+our sales and marketing efforts with both legacy and new customers. Now, I'll turn to the
+
+199
+00:17:47,800 --> 00:17:53,040
+most of the fabric segment. Our most fabric business was affected by our slowdown and shipments
+
+200
+00:17:53,040 --> 00:17:58,000
+heading into the Chinese New Year holiday, resulting in lower than expected sales for the quarter.
+
+201
+00:17:59,120 --> 00:18:02,640
+It is difficult to predict the impact of the holiday shutdown from the year to year,
+
+202
+00:18:02,980 --> 00:18:07,260
+and this year we experienced a greater than expected declining January leading up to the holiday
+
+203
+00:18:07,260 --> 00:18:12,760
+period. As a result, we showed a modest drop in sales compared with a very strong performance
+
+204
+00:18:12,760 --> 00:18:18,240
+in the prior year period. In light of the uncertain business environment we faced, we are pleased
+
+205
+00:18:18,240 --> 00:18:23,180
+with the overall performance of our policy fabric business, particularly given a comparison to a
+
+206
+00:18:23,180 --> 00:18:30,920
+very strong quarter last year in fiscal 2019. We have a strong platform in China and stable, long-term
+
+207
+00:18:30,920 --> 00:18:36,660
+or supplier relationships with vendors that provide us our production due to the strong relationships.
+
+208
+00:18:37,400 --> 00:18:42,580
+This is then an important advantage for call, especially as we've resumed operations at the
+
+209
+00:18:42,580 --> 00:18:48,020
+end of the third quarter following an extended government mandated shutdown in China associated
+
+210
+00:18:48,020 --> 00:18:54,240
+with coronavirus outbreak. We believe this platform supports our ability to manage the current
+
+211
+00:18:54,240 --> 00:18:58,920
+disruptions created by the Southbreak and the procedures required by the Chinese government.
+
+212
+00:19:00,240 --> 00:19:04,600
+Also, our addition of cutting-circuit abilities is Vietnam toward the end of fiscal 2019
+
+213
+00:19:04,600 --> 00:19:11,740
+as further augment our Asian platform. Throughout fiscal 2020, we have continued to
+
+214
+00:19:11,740 --> 00:19:16,660
+execute our strategic focus, introducing new products and of our spinal art customer base.
+
+215
+00:19:17,300 --> 00:19:20,360
+We are especially pleased with the continued growth on our hospitality business
+
+216
+00:19:20,360 --> 00:19:25,020
+as we've extended our reach in the scrolling market. We've went up products,
+
+217
+00:19:25,280 --> 00:19:30,140
+our window treatment and installation services business, has been a key driver of our growing
+
+218
+00:19:30,140 --> 00:19:34,760
+sales and this business and we are excited about the continued growth opportunities as we stand
+
+219
+00:19:34,760 --> 00:19:41,420
+our product portfolio to the hospitality market. Product innovation is also a hallmark of our success
+
+220
+00:19:41,420 --> 00:19:46,500
+in the marketplace and provide the distinct competitive advantage for call. Our line of
+
+221
+00:19:46,500 --> 00:19:52,680
+highly durable, stainless, this mark difference can continue to be very popular with both existing
+
+222
+00:19:52,680 --> 00:19:58,440
+and new customers. We are excited about the demand trends for look smart evolve. Our recently
+
+223
+00:19:58,440 --> 00:20:03,320
+introduced line of sustainability fabrics featuring the use of recycled yarns
+
+224
+00:20:03,320 --> 00:20:08,540
+along with the same stainless system performance. Looking ahead, while the business environment
+
+225
+00:20:08,540 --> 00:20:13,640
+range remains uncertain that the health issues surrounding the coronavirus and China and beyond,
+
+226
+00:20:14,380 --> 00:20:19,760
+we believe we are worth the extra acute our strategy with stable results. We have a unique combination
+
+227
+00:20:19,760 --> 00:20:24,980
+of innovative products, credit designs, a growing customer base across both residential and
+
+228
+00:20:24,980 --> 00:20:30,800
+hospitality markets and a global platform to support our business and be changing customer demand.
+
+229
+00:20:32,040 --> 00:20:36,040
+As such, we remain confident in our ability to deliver another salad performance in our
+
+230
+00:20:36,040 --> 00:20:42,520
+poll-street fabric business in fiscal 2020. Lastly, I'll comment on the results for call-pome accessories,
+
+231
+00:20:42,920 --> 00:20:47,820
+which includes our e-commerce and finished product business offering bed and accessories and home
+
+232
+00:20:47,820 --> 00:20:53,840
+goods. We have worked hard to refine our strategy and drive improved results for our home accessory segment.
+
+233
+00:20:54,640 --> 00:20:58,440
+While it's taking a lot of them, we expected to reach our initial projections for this business.
+
+234
+00:20:59,120 --> 00:21:04,960
+We encourage by recent opportunities with new online marketplaces and business-to-business sales
+
+235
+00:21:04,960 --> 00:21:10,580
+channels. We also remain dedicated to improving our performance on Amazon, which is a
+
+236
+00:21:10,580 --> 00:21:15,900
+principal sales channel for our legacy e-commerce business. In tandem with these strategies, we
+
+237
+00:21:15,900 --> 00:21:20,160
+are continuing to develop new products featuring Colton-Nature's fabrics and the poll-street fabrics,
+
+238
+00:21:20,160 --> 00:21:25,920
+and we are pleased with a very solid showing of this new products at the recent most biggest market.
+
+239
+00:21:26,740 --> 00:21:31,780
+We remain optimistic about potential growth opportunities for Colton accessories and the ability
+
+240
+00:21:31,780 --> 00:21:36,480
+to leverage this new, important sales channel to reach new customers for Colton.
+
+241
+00:21:37,400 --> 00:21:41,060
+Can we now review the outlook for full-quarter and move in to some questions?
+
+242
+00:21:42,460 --> 00:21:46,680
+Importantly, our expectations for the fourth quarter assume the front-of-virus outbreak
+
+243
+00:21:46,680 --> 00:21:52,020
+does not have a greater than anticipated impact on the company's operations, which may affect
+
+244
+00:21:52,020 --> 00:21:57,720
+each of the company's divisions to varying levels. We are monitoring the situation daily and following
+
+245
+00:21:57,720 --> 00:22:03,120
+the processes and procedures provided for in the company's global pandemic disease contingent plan
+
+246
+00:22:03,120 --> 00:22:09,720
+to protect our workforce. However, the potential impact of the coronavirus is difficult to estimate
+
+247
+00:22:09,720 --> 00:22:14,860
+reasonably at this point given the validity and circumstances related to the disease and the
+
+248
+00:22:14,860 --> 00:22:19,880
+prices being taken to contain its spread. So, I would just to those assumptions and limitations,
+
+249
+00:22:20,480 --> 00:22:25,100
+we expect overall sales very precisely compared with the fourth quarter of last year.
+
+250
+00:22:25,820 --> 00:22:30,080
+We expect matches fabulous sales to be slightly down compared with the fourth quarter of last
+
+251
+00:22:30,080 --> 00:22:36,080
+year due to continuing market pressure and softness in our legacy business or in the fourth quarter,
+
+252
+00:22:36,500 --> 00:22:41,060
+while operating income and margins are expected to increase slightly compared with the prior period.
+
+253
+00:22:41,620 --> 00:22:45,600
+In our post-year average segment, we expect fourth quarter sales and operating income
+
+254
+00:22:45,600 --> 00:22:51,260
+and margins to be slightly higher than the prior period. In our home accessory segment, we expect
+
+255
+00:22:51,260 --> 00:22:57,340
+fourth quarter sales to be comfortable to the fourth quarter last fiscal year. We expect an operating
+
+256
+00:22:57,340 --> 00:23:02,240
+loss for the fourth quarter but with significant improvement compared to the prior year period
+
+257
+00:23:02,240 --> 00:23:07,000
+and continued quarter over four is the financial improvement for this fiscal year.
+
+258
+00:23:07,640 --> 00:23:12,500
+Consider these factors, the company expects report pre-fax income for the fourth quarter
+
+259
+00:23:12,500 --> 00:23:18,220
+in the range of 1.9 million to 2.4 million, excluding restructuring and related charge of the
+
+260
+00:23:18,220 --> 00:23:25,000
+credits, other non-recurring charges and impairment charges if any. Pre-fax income for last year's
+
+261
+00:23:25,000 --> 00:23:30,520
+fourth quarter was 1.5 million, which included a non-recurring charge of $500,000.
+
+262
+00:23:31,360 --> 00:23:35,620
+It's including this charge pre-fax income for the fourth quarter last year was $2 million.
+
+263
+00:23:36,340 --> 00:23:41,960
+Based on our current projection capital expenditures for this fiscal year are now expected to be
+
+264
+00:23:41,960 --> 00:23:47,700
+in the 6 million to 6.5 million to our range. The pre-fax and an amirization expected to be
+
+265
+00:23:47,700 --> 00:23:53,380
+approximately 8.6 million. Additionally, pre-cache fell for this fiscal year's expected to be
+
+266
+00:23:53,380 --> 00:23:58,580
+moderately down as compared to last year's results. With that, we will now take your questions.
+
+267
+00:24:01,000 --> 00:24:05,140
+Thank you. If you'd like to ask a question, please signal by pressing star 1 on your telephone
+
+268
+00:24:05,140 --> 00:24:09,140
+keypad. If you're using a speakerphone, please make sure your new function is turned off to
+
+269
+00:24:09,140 --> 00:24:12,940
+allow your signal or reach our equipment. Again, press star 1 to ask a question.
+
+270
+00:24:13,400 --> 00:24:16,680
+We'll pause for just a moment to allow everyone in opportunities signal for questions.
+
+271
+00:24:26,340 --> 00:24:29,580
+We'll take our first question from Bobby Griffin with Raymond James. Please go ahead.
+
+272
+00:24:31,100 --> 00:24:32,820
+Good morning, buddy. Did you take my questions?
+
+273
+00:24:34,300 --> 00:24:34,860
+Good morning, buddy.
+
+274
+00:24:36,060 --> 00:24:40,560
+So I get the thing that I want to talk about is, um, we bought out maybe adding some fabric,
+
+275
+00:24:40,560 --> 00:24:45,920
+production capabilities and Vietnam, and maybe can we expand on what those capabilities are
+
+276
+00:24:45,920 --> 00:24:51,980
+giving you guys and what's the strategy to participate more and what I guess we can call the
+
+277
+00:24:51,980 --> 00:24:55,360
+Asia import market from afters is back into the US.
+
+278
+00:24:56,720 --> 00:24:59,680
+Right. Thank you, Bobby. This is your, I'll take that question.
+
+279
+00:25:01,100 --> 00:25:06,580
+Yeah, you have to go back a little bit. We think about both anti-domping and tariffs.
+
+280
+00:25:07,560 --> 00:25:11,000
+You know, which it feels like, you know, now we're not even talking about that anymore.
+
+281
+00:25:11,260 --> 00:25:15,580
+But the whole thing pretty significant disruption over the last year, the section 301 tariffs,
+
+282
+00:25:15,760 --> 00:25:18,960
+the rules for a poultry and mattress service are quite different.
+
+283
+00:25:19,440 --> 00:25:24,600
+So the reason we're looking primarily to establish fabric manufacturing and Vietnam,
+
+284
+00:25:25,520 --> 00:25:28,520
+is because today mattress fabrics have a fairly significant
+
+285
+00:25:29,660 --> 00:25:33,420
+extra 301 tariffs coming from China as do mattress covers.
+
+286
+00:25:34,880 --> 00:25:41,300
+Unlike furniture or poultry fabric, we can shift fabrics from China to Vietnam to avoid it,
+
+287
+00:25:41,420 --> 00:25:46,600
+Sarah. Unless you make the full-some cover fabric all the way to cover and Vietnam,
+
+288
+00:25:46,800 --> 00:25:54,260
+you still can still pay the extra tariff. So for us, establishing in Vietnam is a risk management
+
+289
+00:25:54,260 --> 00:26:03,400
+play, a cost-saving play, and certainly gives us a ability to make covers that we can
+
+290
+00:26:03,400 --> 00:26:08,200
+into other countries that are making beds that end up in the US or bring fabric and
+
+291
+00:26:08,200 --> 00:26:11,220
+covers of our own back to us in the US.
+
+292
+00:26:13,120 --> 00:26:16,280
+We'll go back to our own. Yeah, that's really helpful. I'm just curious,
+
+293
+00:26:16,480 --> 00:26:19,920
+problem of competitive standpoint. Once you get this operation set up,
+
+294
+00:26:20,160 --> 00:26:24,740
+will those corresponding covers that you can now make in Vietnam be competitive price
+
+295
+00:26:24,740 --> 00:26:27,960
+to some of the covers that are already going on in courts?
+
+296
+00:26:27,960 --> 00:26:35,140
+In court of beds into the US today? Yes, our Bobby, we've been very competitive with covers
+
+297
+00:26:35,760 --> 00:26:39,780
+already, mattress covers that we're making through our cold China platform,
+
+298
+00:26:40,860 --> 00:26:45,140
+has been very competitive, and there are already opportunities to tear a lasting there.
+
+299
+00:26:45,700 --> 00:26:54,160
+But to be more advantageous to deal with US care rules and costs, Vietnam could be potentially
+
+300
+00:26:56,100 --> 00:27:02,040
+more advantageous in certain cases. Okay, and then second, for me on the home accessory business,
+
+301
+00:27:02,220 --> 00:27:07,240
+you talked about maybe including some of the performance on the Amazon channel. So if we can
+
+302
+00:27:07,240 --> 00:27:12,360
+make expand a little bit on those strategies, and then second, is there a big raw opportunity
+
+303
+00:27:12,360 --> 00:27:16,020
+to sell some of those finished products and retail locations?
+
+304
+00:27:18,460 --> 00:27:23,120
+Yes, Bobby, those are really good questions too. First, I'll touch on the Amazon
+
+305
+00:27:23,120 --> 00:27:30,580
+part. When we first invested in home accessories, Amazon was the sole,
+
+306
+00:27:30,580 --> 00:27:34,860
+really, they primarily primary part of the business up to 80% of the sales.
+
+307
+00:27:35,960 --> 00:27:40,720
+And we were really focused on that. Since the time we've invested, it's become more
+
+308
+00:27:40,720 --> 00:27:46,960
+costly to do business and to rank higher, to Google AdWords, to just find yourself higher in the
+
+309
+00:27:46,960 --> 00:27:52,400
+rankings, or to end up cost-nust more money than we might have expected. So we've dialed back our
+
+310
+00:27:52,400 --> 00:27:58,180
+free and zone Amazon to really what we consider our core, most stable, most cost-effective products.
+
+311
+00:27:58,940 --> 00:28:03,280
+And we're trying to do what we consider to be an appropriate level of advertising. So what we
+
+312
+00:28:03,280 --> 00:28:08,580
+have, based on Amazon today, we believe we can service well. It's a good quality product that
+
+313
+00:28:08,580 --> 00:28:13,920
+should rank well, and we don't have to over-advertise it and spend too much money to make it work.
+
+314
+00:28:14,540 --> 00:28:20,360
+So we're anticipating Amazon being a significant, but more like a 50% share of our business
+
+315
+00:28:20,360 --> 00:28:26,160
+than not such a heavy piece. For certain, we have great opportunities in all of our accessory
+
+316
+00:28:26,160 --> 00:28:33,000
+products on the B2B side. We have a lot of customers, roll-packed, bad-end customers that are looking
+
+317
+00:28:33,640 --> 00:28:39,480
+for products that tack on and have additional sale accessories. We also have a chance to sell
+
+318
+00:28:39,480 --> 00:28:45,780
+some of our products into some retail direct distribution. And that is working. Sometimes it's
+
+319
+00:28:46,920 --> 00:28:52,260
+our best thing to do is to get on the retail cycle, but we are very optimistic about that opportunity also.
+
+320
+00:28:53,940 --> 00:28:57,920
+All right, I appreciate you talking about questions. Very helpful. That's the welcome to the next
+
+321
+00:28:57,920 --> 00:29:06,220
+course. Yes, sir. Thank you. Once again, that is Star 1 to ask a question. If you find
+
+322
+00:29:06,220 --> 00:29:10,540
+their question has been answered, you may remove yourself from the queue by pressing Star 2.
+
+323
+00:29:10,900 --> 00:29:16,860
+Again, Star 1 to ask questions. We'll take our next question from Paul Bez with Steephil.
+
+324
+00:29:18,940 --> 00:29:24,820
+Good morning, everyone. Continuing with Amazon, you mentioned some new sellers or
+
+325
+00:29:24,820 --> 00:29:32,360
+violating terms. Can you explain what's going on there? Maybe if that gets rectified,
+
+326
+00:29:32,440 --> 00:29:39,340
+do you know you do some there's any less competition? Yes, sir. Well, Paul, thank you for the
+
+327
+00:29:39,340 --> 00:29:45,760
+question. Let's see about I'll take that to. Basically, what's happened since we first started with
+
+328
+00:29:45,760 --> 00:29:51,500
+Amazon. There's been a lot of stories in the press about this. There have been times where
+
+329
+00:29:51,500 --> 00:29:56,500
+primarily Chinese sellers have flooded the marketplace on commodity items,
+
+330
+00:29:57,860 --> 00:30:02,760
+mattress protectors and mattress pads and things that we specialize in. And
+
+331
+00:30:02,760 --> 00:30:08,600
+in the Ghana is pretty specific in terms of service the way you acquire five star reviews.
+
+332
+00:30:09,200 --> 00:30:15,080
+We have a lot of reviews that we've earned through steady normal processes selling items
+
+333
+00:30:15,860 --> 00:30:19,960
+it's not really in terms of service to be doing a lot of free giveaways and
+
+334
+00:30:19,960 --> 00:30:26,140
+fabricating reviews and also to be downgrading competitors with fake reviews which we have found
+
+335
+00:30:27,440 --> 00:30:31,740
+instances of all those things. And we have reported them to really high levels in Amazon
+
+336
+00:30:31,740 --> 00:30:38,320
+and in Nathan Headway. So Amazon is working really hard to change their method the way they
+
+337
+00:30:38,880 --> 00:30:43,360
+rank suppliers. And I think in time that will get better. But it's a pretty
+
+338
+00:30:43,360 --> 00:30:49,460
+pretty long fight for someone like us to make a big impact really quick. But that's what we mean by
+
+339
+00:30:49,460 --> 00:30:53,920
+terms of service violation. It's really fabricated and falsified reviews primarily.
+
+340
+00:30:55,740 --> 00:31:03,340
+Okay, thanks. The tap X was reduced. The just the conservative cash or whatever you
+
+341
+00:31:04,720 --> 00:31:13,000
+did you my low of that song. Yeah, well, this can. Yeah, we looked at the year and given our
+
+342
+00:31:13,000 --> 00:31:18,660
+acquisition we started prioritizing projects. And so, you know, we have a certain amount of what
+
+343
+00:31:18,660 --> 00:31:25,060
+we call maintenance cat backs, which is in that six million or so range. So when you look at
+
+344
+00:31:25,060 --> 00:31:30,210
+where we're ending up projected end up and then looking forward, I mean, we aren't going to
+
+345
+00:31:30,980 --> 00:31:37,620
+in this time of uncertainty. We are going to prioritize projects and as we say, keep a very close
+
+346
+00:31:37,620 --> 00:31:44,800
+eye on our cash. But we will continue to invest in the business as we always have. And we'll just have to,
+
+347
+00:31:45,320 --> 00:31:50,260
+you know, just mark things closely and prioritize projects as they come along.
+
+348
+00:31:52,100 --> 00:31:59,700
+Okay, thanks. And lastly, um, of course margins in the mattress segment, um, um,
+
+349
+00:31:59,700 --> 00:32:07,080
+little lower expectation of the year. And that's just the disruption from the holiday shutdown or
+
+350
+00:32:07,080 --> 00:32:13,920
+any sales going on there. Now, that's that's a good, that's a good insight there. The, uh,
+
+351
+00:32:13,920 --> 00:32:19,960
+obviously the lower sales had an impact. But there were a lot of moving parts with the shutdowns and
+
+352
+00:32:19,960 --> 00:32:25,520
+all that in the quarter. And so that was the primary reason for the more it should be in down. You have to
+
+353
+00:32:25,520 --> 00:32:33,220
+give the lower sales and the other disruption as well. Okay. Thank you very much. Thank you.
+
+354
+00:32:35,450 --> 00:32:39,830
+We'll take our next question from Marco Rodriguez, a stone gate capital markets. Please go ahead.
+
+355
+00:32:41,510 --> 00:32:43,830
+Good morning, guys. Thank you for taking my questions.
+
+356
+00:32:45,010 --> 00:32:51,090
+We're really, uh, I was wondering if maybe you could talk a little bit more about the expansion activities
+
+357
+00:32:52,230 --> 00:32:56,970
+that you're doing here in Vietnam and Haiti. If you just need to be placed, um,
+
+358
+00:32:57,490 --> 00:33:04,170
+a timeline as far as Wendy's capabilities will be there and then in the cost associated with those.
+
+359
+00:33:05,290 --> 00:33:11,390
+Yes, sir. Thanks for the questions, Marco. I'm the expansions in Vietnam and Haiti.
+
+360
+00:33:12,750 --> 00:33:17,330
+Or both really targeted for the mattress coverage business in terms of the expansion standpoint.
+
+361
+00:33:17,570 --> 00:33:21,870
+We're already operating pretty significantly in Vietnam for our whole street cutting sockets.
+
+362
+00:33:22,930 --> 00:33:29,130
+That's performing well. Haiti, you know, we sort of have a two-pollum strategy, a really three-pollum
+
+363
+00:33:29,130 --> 00:33:35,690
+strategy for mattress covers. You know, we have our UF business that is a prototyping and put
+
+364
+00:33:35,690 --> 00:33:42,710
+rollout and emergency recovery platform that works well for us. Haiti is a very low-cost
+
+365
+00:33:43,650 --> 00:33:49,990
+opportunity that we see often a mere sourcing potential. So we're able to drive
+
+366
+00:33:51,070 --> 00:33:56,750
+significantly faster, lead times in Haiti. It's been a really resounding success for so far and we're just
+
+367
+00:33:56,750 --> 00:34:02,810
+expanding the building. So it's not a significant expense. You know, we're just building
+
+368
+00:34:02,810 --> 00:34:06,870
+some extra space and that's more so much. Getting into cut and so is not a heavy
+
+369
+00:34:06,870 --> 00:34:13,970
+context venture. So we want to just take being in that plan and having additional capacity.
+
+370
+00:34:14,050 --> 00:34:19,710
+This summer, it's a pretty fast, uh, pretty fast uprising there and we're excited about Haiti.
+
+371
+00:34:20,210 --> 00:34:25,230
+The good part about it is we can bring fabric from anywhere in the world today and
+
+372
+00:34:25,230 --> 00:34:30,510
+if it's so-on- and Haiti and comes back to UF, there's no duty on any of the products in or out.
+
+373
+00:34:31,070 --> 00:34:36,490
+So very advantageous platform that should provide us with, uh, fasterly times if we forecast
+
+374
+00:34:36,490 --> 00:34:43,070
+and store inventory as the red places. Vietnam is really an important ability for us to dabble
+
+375
+00:34:43,070 --> 00:34:49,430
+with mattress fabrics in a small way. We'll start, start small, mainly focused on serving
+
+376
+00:34:49,430 --> 00:34:55,670
+Asian customers. And that's our attempt to get after some of the beds that are being made in
+
+377
+00:34:56,410 --> 00:35:02,530
+Asia and we can do that with both fabric or with a sun mattress cover. If we need to, we also have
+
+378
+00:35:02,530 --> 00:35:07,770
+the ability to bring some of that back to the UF. Not preferred on lead time basins, but it could be
+
+379
+00:35:07,770 --> 00:35:14,690
+good for cost and we'll just do that on an ethnicic basis and we would avoid a section 301 pair of.
+
+380
+00:35:17,220 --> 00:35:25,600
+It understood and then in terms of the, uh, the service platform, um, additions or enhancements
+
+381
+00:35:25,600 --> 00:35:30,120
+so you're taking a look at in the end and then you inventory management. Can you maybe expand
+
+382
+00:35:30,120 --> 00:35:36,460
+a little bit more on what sort of impact if any you might see on the P&L and or the balance sheet with those?
+
+383
+00:35:38,560 --> 00:35:43,920
+Well, what, and I'm not like all that can comment on the impact, but I'll say at the way the
+
+384
+00:35:43,920 --> 00:35:49,820
+reason we're thinking about it is the mattress industry always for a long time was a pretty quick
+
+385
+00:35:49,820 --> 00:35:56,300
+speed to market business where we pretty much inventory shift everything same day and we still do that
+
+386
+00:35:56,300 --> 00:36:02,620
+for a big part of the market. But if things have gotten more diverse with imported mattresses and
+
+387
+00:36:02,620 --> 00:36:08,560
+imported components, the lead times have gotten a longer. So we've tried to then match our platform
+
+388
+00:36:08,560 --> 00:36:15,320
+with all the multi companies that we're in, UF, Canada, China, Haiti, Vietnam, and then our
+
+389
+00:36:15,320 --> 00:36:21,120
+sourcing business in Turkey, we want to bring lead times back down even with that global strategy.
+
+390
+00:36:21,540 --> 00:36:25,920
+So our anticipation would not be to get out of the longer lead times that we've had recently,
+
+391
+00:36:26,400 --> 00:36:30,920
+shorten those lead times down. So we're not caught with so much exposure on the water as market
+
+392
+00:36:30,920 --> 00:36:36,940
+conditions change. So we're just, our intention is to bring a better efficient management of our scheduling,
+
+393
+00:36:38,260 --> 00:36:43,520
+faster lead times to cost most to make them happy and then reduce our exposure for extra inventory.
+
+394
+00:36:45,240 --> 00:36:51,320
+Yeah, Marco, this can and that's, we had the extra inventory. We were expecting, obviously, a better
+
+395
+00:36:51,320 --> 00:36:57,740
+for them we had and so we've got up inventory that those sales didn't materialize, but now with this
+
+396
+00:36:58,140 --> 00:37:05,580
+new focus, we should be able to get inventory down and keep it in line work consistently,
+
+397
+00:37:05,580 --> 00:37:11,780
+which will obviously help improve the cash flow in the fourth quarter, but we're excited about
+
+398
+00:37:11,780 --> 00:37:18,340
+the new process and hopefully don't get back in the situation where we build up inventory
+
+399
+00:37:19,280 --> 00:37:25,200
+and anticipate some sales that don't materialize. So this is an exciting move and one that
+
+400
+00:37:26,040 --> 00:37:33,340
+works and anxious to get started. And last quick question, let's kind of a difficult one here on
+
+401
+00:37:33,340 --> 00:37:42,020
+guidance. You built in some sort of an impact for coronavirus, but just kind of curious,
+
+402
+00:37:42,180 --> 00:37:46,900
+maybe you can put a little bit more color around what, what does a worse than you conditions mean
+
+403
+00:37:46,900 --> 00:37:54,860
+for you or look like? Are we talking additional shutdowns in China, as far as the risk is concerned
+
+404
+00:37:54,860 --> 00:38:01,420
+and I know that you also brought the fact that obviously consumer confidence in US is a big unknown
+
+405
+00:38:02,060 --> 00:38:09,860
+as it stands right now. Yeah, Marco, I'll answer a minute before I want to jump in. Yeah,
+
+406
+00:38:12,540 --> 00:38:20,820
+forecasting in this environment is extremely difficult. We put a lot of
+
+407
+00:38:20,820 --> 00:38:28,740
+language around the uncertainty, as you know, everybody reads what happens, the news comes out
+
+408
+00:38:28,740 --> 00:38:37,980
+so right now, we are things are operating well in China, things are recovering, so we've got
+
+409
+00:38:37,980 --> 00:38:47,300
+that that news there, but you know things change daily. So given where we are, we expect a good
+
+410
+00:38:47,300 --> 00:38:54,580
+quarter, the fourth quarter, but as I said things can change quickly and we'll just have the weight and
+
+411
+00:38:54,580 --> 00:39:01,300
+we've got processes and systems that we can react to and make changes and be flexible and are
+
+412
+00:39:01,300 --> 00:39:08,480
+in our flexible platforms, but it's just a very, very uncertain time right now and so we're just
+
+413
+00:39:08,800 --> 00:39:14,080
+to be very cautious in how we forecast. We don't know if you want to, yeah, I'll add to that
+
+414
+00:39:14,080 --> 00:39:20,840
+can thank you Marco just in relation to the current situation for the Appostro side in China.
+
+415
+00:39:21,640 --> 00:39:29,660
+We as we've relayed, we've really seen a return now to mostly normal situations, very quickly,
+
+416
+00:39:29,940 --> 00:39:37,180
+getting back to normal situations there. We had a one week delay in our China operation,
+
+417
+00:39:38,400 --> 00:39:50,820
+a government mandated one week delay before we were able to get back to operating and then we
+
+418
+00:39:50,820 --> 00:39:57,540
+almost pull output again. So the current situation is, has been very positive. We've experienced
+
+419
+00:39:57,540 --> 00:40:05,700
+minimal delays and disruptions to supply to our customer base as a result. And so while it
+
+420
+00:40:05,700 --> 00:40:13,280
+remains a dynamic situation for sure and and uncertainty, the current picture is China has recovered
+
+421
+00:40:13,280 --> 00:40:20,160
+quite nicely and our supply base is back to near full output and so at the moment there appears
+
+422
+00:40:20,160 --> 00:40:27,860
+the minimally delay is coming from it. I think thank you, Scott. I appreciate your time.
+
+423
+00:40:29,380 --> 00:40:36,380
+Thank you. Thank you, Merger. It appears there are no further questions at this time. Mr. Iskump,
+
+424
+00:40:36,560 --> 00:40:39,500
+I'd like to turn the conference back to you for any additional closing remarks.
+
+425
+00:40:41,220 --> 00:40:45,500
+Okay, thank you, operator and again, thanks to everyone for your participation and your
+
+426
+00:40:45,500 --> 00:40:50,660
+interest in call. We look forward to updating you on our progress next quarter. Have a great day.
+
+427
+00:40:53,260 --> 00:40:55,520
+This concludes today's call. Thank you for your participation.
+
+428
+00:40:55,520 --> 00:40:56,600
+I may now disconnect.

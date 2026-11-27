@@ -39,66 +39,9 @@ In compliance with the assignment requirement for independent thinking:
   - **Novel Technical Approach:** Multimodal sensor fusion coupling high-speed optical kinematics ($60\text{ fps}$ video) with inertial measurement units (IMU high-frequency accelerometer/gyroscope signals) to capture sub-visual micro-tremors ($8 - 12\text{ Hz}$).
   - **Safety-Critical Feature Set:** Dynamic RIR regression and an anticipatory audio-haptic emergency warning trigger when the system detects imminent concentric stall, effectively functioning as an autonomous digital spotter.
 
----
-
-## 4. Proposed Technical Architecture & Multimodal Pipeline
-
-The proposed system operates through four modular layers:
-
-```mermaid
-flowchart TD
-    subgraph Data Acquisition
-        A["Smartphone Camera (60fps Video)"] --> B["Kinematic Extraction (MediaPipe / YOLO-Pose)"]
-        C["Smartwatch / IMU Wearable"] --> D["Inertial Telemetry (Accel / Gyro 100Hz)"]
-    end
-
-    subgraph Feature Engineering
-        B --> E["Kinematic Features: Velocity Loss (V_loss), Sticking Duration, Joint Deceleration"]
-        D --> F["Physiological Features: Micro-tremor RMS, Spectral Energy (8-12 Hz)"]
-    end
-
-    subgraph Multimodal Fusion & Inference
-        E --> G["Temporal Fusion Network (LSTM / Transformer)"]
-        F --> G
-        G --> H["Dynamic RIR Estimator: RIR in [0, 3]"]
-        G --> I["Failure Risk Classifier: Safe / Warning / Critical"]
-    end
-
-    subgraph Safety Intervention
-        I -->|Critical Failure Imminent| J["Real-time Audio Alert & Smartwatch Haptic Pulse"]
-        H --> K["Post-Set Analytics & Velocity-Loss Dashboard"]
-```
-
-### Layer Details:
-1. **Kinematic Feature Extraction:** Tracks barbell vertical trajectory, Mean Propulsive Velocity (MPV), and Concentric Peak Velocity. Velocity loss across repetitions within a set ($V_{\text{loss}}\% = \frac{V_1 - V_i}{V_1} \times 100$) serves as a primary mechanical indicator of fatigue.
-2. **Physiological & Inertial Telemetry:** High-frequency (100 Hz) accelerometer and gyroscope data capture involuntary limb micro-tremors that emerge as motor units synchronize under high neuro-muscular strain.
-3. **Multimodal Fusion Engine:** A lightweight temporal model aligns kinematic velocity curves with inertial tremor spectra to infer the instantaneous physiological reserve.
-4. **Predictive Spotting & Interventions:** When predicted $RIR \le 0.5$ and instantaneous velocity drops below critical minimum threshold ($V_{\text{crit}} \approx 0.15\text{ m/s}$), the system delivers sub-second audio and haptic cues instructing the lifter to rack the bar safely.
 
 ---
 
-## 5. Computational Thinking Methodology
-
-This project directly demonstrates the four pillars of Computational Thinking:
-
-| Computational Thinking Pillar | Application in Muscular Failure Prediction |
-| :--- | :--- |
-| **Decomposition** | Dividing the complex problem of physical exhaustion into isolated, measurable subsystems: barbell keypoint trajectory tracking, kinematic velocity derivation, temporal frequency analysis of micro-tremors, multimodal alignment, and rule-based safety alerts. |
-| **Pattern Recognition** | Identifying empirical mathematical signatures preceding mechanical failure, specifically the exponential decay in Mean Propulsive Velocity (MPV) paired with power spectral density peaks in the $8 - 12\text{ Hz}$ tremor band. |
-| **Abstraction** | Transforming noisy, high-dimensional raw pixel arrays and high-frequency sensor readings into simplified, normalized mathematical indices: relative velocity loss percentage ($V_{\text{loss}}\%$), sticking point duration ($\Delta t_{\text{stick}}$), and discrete Reps in Reserve estimates ($RIR \in \{0, 1, 2, 3\}$). |
-| **Algorithm Design** | Designing a sliding-window temporal filtering algorithm that synchronizes asynchronous optical and inertial timestamps, calculates instantaneous deceleration, and triggers safety interventions with sub-200ms latency. |
-
----
-
-## 6. Implementation Feasibility & Technology Stack
-
-- **Computer Vision & Kinematics:** Python, OpenCV, MediaPipe Pose / YOLO-Pose lightweight ONNX models running on-device.
-- **Signal Processing & Sensor Ingestion:** SciPy for Butterworth bandpass filtering ($8 - 12\text{ Hz}$ tremor isolation) and Fast Fourier Transform (FFT) feature extraction.
-- **Model Inference:** Lightweight PyTorch / ONNX Runtime temporal regressor optimized for mobile execution ($< 25\text{ ms}$ per inference frame).
-- **Client & Interface:** Responsive web/mobile dashboard built with Streamlit / React for real-time telemetry playback and post-workout exertion curves.
-
----
-
-## 7. Conclusion
+## 4. Conclusion
 
 The Multimodal Muscular Failure Prediction system bridges the critical gap between visual movement aesthetics and internal muscular physiology. By grounding safety-critical training decisions in computational thinking, multimodal sensor fusion, and predictive machine learning, the project delivers a novel, practical, and intellectually rigorous contribution to sports engineering and injury prevention.

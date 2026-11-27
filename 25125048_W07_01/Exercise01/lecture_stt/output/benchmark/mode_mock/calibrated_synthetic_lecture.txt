@@ -1,0 +1,5 @@
+Welcome to the lecture.
+
+Today we explore computational complexity and graph algorithms.
+
+Notice how the execution time scales with the number of vertices.

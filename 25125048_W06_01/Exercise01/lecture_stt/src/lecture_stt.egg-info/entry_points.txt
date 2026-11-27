@@ -1,0 +1,2 @@
+[console_scripts]
+lecture-stt = lecture_stt.cli:main

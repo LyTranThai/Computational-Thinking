@@ -1,0 +1,23 @@
+# Environment secrets
+.env
+*.env
+.env.*
+!.env.example
+!example.env
+
+# Virtual environments
+.venv/
+*.venv/
+lc-academy-env/
+venv/
+env/
+
+# Build and package caches
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+
+# Compressed archives
+*.tar.gz
+*.zip

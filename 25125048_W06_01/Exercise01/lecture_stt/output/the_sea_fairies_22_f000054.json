@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "total_segments": 1,
+  "segments": [
+    {
+      "id": 1,
+      "start_time": 0.27,
+      "end_time": 4.13,
+      "duration": 3.86,
+      "text": "Finally, Trot said softly, the land's the best cat in.",
+      "confidence": -0.517,
+      "words": [
+        {
+          "word": "Finally,",
+          "start": 0.27,
+          "end": 0.91,
+          "probability": 0.877
+        },
+        {
+          "word": "Trot",
+          "start": 1.09,
+          "end": 1.25,
+          "probability": 0.529
+        },
+        {
+          "word": "said",
+          "start": 1.25,
+          "end": 1.53,
+          "probability": 0.926
+        },
+        {
+          "word": "softly,",
+          "start": 1.53,
+          "end": 2.07,
+          "probability": 0.886
+        },
+        {
+          "word": "the",
+          "start": 2.83,
+          "end": 2.89,
+          "probability": 0.272
+        },
+        {
+          "word": "land's",
+          "start": 2.89,
+          "end": 3.31,
+          "probability": 0.505
+        },
+        {
+          "word": "the",
+          "start": 3.31,
+          "end": 3.41,
+          "probability": 0.99
+        },
+        {
+          "word": "best",
+          "start": 3.41,
+          "end": 3.67,
+          "probability": 0.991
+        },
+        {
+          "word": "cat",
+          "start": 3.67,
+          "end": 3.93,
+          "probability": 0.83
+        },
+        {
+          "word": "in.",
+          "start": 3.93,
+          "end": 4.13,
+          "probability": 0.351
+        }
+      ]
+    }
+  ]
+}

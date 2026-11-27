@@ -1,0 +1,88 @@
+{
+  "version": "1.0",
+  "total_segments": 1,
+  "segments": [
+    {
+      "id": 1,
+      "start_time": 0.0,
+      "end_time": 6.46,
+      "duration": 6.46,
+      "text": "Welcome to CS252 computational thinking. Today we discuss speech to text architecture.",
+      "confidence": -0.17,
+      "words": [
+        {
+          "word": "Welcome",
+          "start": 0.0,
+          "end": 0.42,
+          "probability": 0.924
+        },
+        {
+          "word": "to",
+          "start": 0.42,
+          "end": 0.64,
+          "probability": 0.996
+        },
+        {
+          "word": "CS252",
+          "start": 0.64,
+          "end": 1.84,
+          "probability": 0.749
+        },
+        {
+          "word": "computational",
+          "start": 1.84,
+          "end": 2.64,
+          "probability": 0.486
+        },
+        {
+          "word": "thinking.",
+          "start": 2.64,
+          "end": 3.1,
+          "probability": 0.992
+        },
+        {
+          "word": "Today",
+          "start": 4.12,
+          "end": 4.36,
+          "probability": 0.982
+        },
+        {
+          "word": "we",
+          "start": 4.36,
+          "end": 4.6,
+          "probability": 0.95
+        },
+        {
+          "word": "discuss",
+          "start": 4.6,
+          "end": 4.88,
+          "probability": 0.989
+        },
+        {
+          "word": "speech",
+          "start": 4.88,
+          "end": 5.32,
+          "probability": 0.728
+        },
+        {
+          "word": "to",
+          "start": 5.32,
+          "end": 5.54,
+          "probability": 0.706
+        },
+        {
+          "word": "text",
+          "start": 5.54,
+          "end": 5.8,
+          "probability": 0.991
+        },
+        {
+          "word": "architecture.",
+          "start": 5.8,
+          "end": 6.46,
+          "probability": 0.995
+        }
+      ]
+    }
+  ]
+}

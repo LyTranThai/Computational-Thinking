@@ -1,0 +1,3 @@
+Welcome to CS252 Computational Thinking.
+
+Today we discuss speech to text architecture.

@@ -1,0 +1,439 @@
+1
+00:00:02,860 --> 00:00:28,860
+Good morning, ladies and gentlemen. Welcome to the Monroe Enks earnings conference call for the third quarter fiscal 2020. This time all participants are in a listening mode. Later we will conduct a question and answer session and instructions will follow at that time. If anyone should require assistance during the call, please press star zero on your touch tone phone. To remind your ladies and gentlemen this conference is being recorded, it can may not be reproduced in whole or in part without permission from the company.
+
+2
+00:00:56,660 --> 00:00:59,460
+Thank you.
+
+3
+00:01:00,940 --> 00:01:28,800
+If I could draw your attention to the Safe Harbor Statement on slide two of the presentation, I'd like to remind participants on this morning's call that our presentation includes some forward-looking statements about Monroe's future performance. Actual results may differ materially from those suggested by our comments today. The most significant factors that could affect future results are outlined in Monroe's filings with the SEC and in our earnings release.
+
+4
+00:01:30,000 --> 00:01:59,900
+The company disclaims any intention or obligation to update or revise any forward-looking statements, whether as a result of new information, future events, or otherwise, except as required by law. Additionally, on today's call, management statements include a discussion of certain non-gap financial measures, which are intended to supplement and not be substitutes for comparable gap measures. Reconciliation of such supplemental information to the
+
+5
+00:02:02,040 --> 00:02:04,980
+and the conference.
+
+6
+00:02:30,000 --> 00:02:58,360
+reported cops down 0.9% in the third quarter as higher year over year ticket was offset by negative traffic. In October and the beginning of November, we performed well against difficult comparisons in the prior year. Mild weather conditions towards the end of November and end of December caused the slowdown across our core northern markets. These conditions have continued into January with our comparable store sales down 4% during the month.
+
+7
+00:03:00,000 --> 00:03:29,880
+like talking about the weather, however, it is impossible to ignore the impact it has on our business. While we are not satisfied with our financial results this quarter, we are executing well against the areas within our control. In particular, we continue to move deeper into our company transformation and our confident we are on the right path. We are committed to making the necessary changes across our organization to position us to deliver strong results no matter
+
+8
+00:03:30,000 --> 00:03:59,940
+the external circumstances. Moving on to our performance by category in the third quarter, we were down 1% year over year and entire comparable store sales. As higher ticket year over year was offset by the client and tire volume. We experienced more normalized retail pricing in this quarter and are focused on further refining our tire strategy to drive strength in our largest category. Importantly, we are on track to roll out our tire category management
+
+9
+00:04:00,000 --> 00:04:28,580
+and pricing system beginning in the first quarter of fiscal 2021, which will enable a more dynamic and sophisticated approach to real-time pricing. I'll provide more details on this shortly. According to our service and repair categories, we saw a 3% decline in breaks year over year, falling short of a difficult comparison in the third quarter last year. In maintenance, we were flat while front-end shocks were down 1% and alignments decline 3% year over year.
+
+10
+00:04:30,000 --> 00:04:59,900
+our southern markets outperformed our northern markets as expected given the mild winter weather conditions we faced in this region. These stores added 22.7 million in revenue during the quarter, including 20.7 million from recent acquisitions. Regarding our various market performance during the quarter, we saw a decline of 20 basis points compared to the prior year period, primarily driven by the decrease in our comparable store sales, which resulted in higher fixed costs with the
+
+11
+00:05:00,000 --> 00:05:29,800
+percentage of sales. Our variable margin, on the other hand, expanded due to lower year-over-year material cost as a percentage of sales, while slightly higher than the prior year quarter technician labor as a percentage of sales decreased sequentially from last quarter. This is a good example of us executing well against the areas within our control. We identified issues last quarter that arose from our transformation and took corrective action to drive improved results. We will have additional opportunities to
+
+12
+00:05:30,000 --> 00:05:59,640
+continue to improve results in this area as we implement our cloud-based storage staffing and scheduling model towards the end of this fiscal year, which would be critical for us to seamlessly adjust the changes in demand dynamics without sacrificing sales. I'd now like to turn to the progress we've made in our Monroe Forward Strategy, beginning with our store rebrand and re-image initiative on slide four. This initiative focuses on creating a more consistent store appearance
+
+13
+00:06:00,000 --> 00:06:29,960
+while also implementing standardized and store operating procedures which we call our Monroe Playbook. Additionally, we are rebranding select stores to a tire oriented banner where targeted demographics favor this type of store format in order to increase tire sales without sacrificing service revenues. During the first half of fiscal 2020, we finalize the transformations of our first group of stores which includes 44 locations in Rochester, New York and
+
+14
+00:06:51,660 --> 00:06:53,060
+the
+
+15
+00:07:00,000 --> 00:07:29,160
+by higher awareness for tires. Turning to slide five, I'd like to provide some additional context regarding our strategic rationale as we transform our store base. As many of you know, we operate in two store formats. Our service brand stores which generate approximately $600,000 per store in annualized sales and our tire brand stores which generate approximately 1.2 million per store in annualized sales. Prior to any rebrand activity, we operate
+
+16
+00:07:38,280 --> 00:07:59,980
+We are prioritizing the higher volume tire brands. Throughout this process, we will be consolidating our regional brands, focusing on shifting our service brands over the tire brands. The lower number of brands will also allow us to improve our marketing productivity. When we speak to re-imaging stores, this primarily means modernizing the brand's
+
+17
+00:08:00,000 --> 00:08:29,720
+in the appearance of our stores with no associated brand change. As we are making decisions regarding rebranding versus re-imaging stores, we are leveraging our analytical model as well as taking into account our brand equity in that market. Looking at the bottom left of the slide, you can see here the progress we have made so far. We are very much in the early innings of this transformation with 200 re-stores substantially completed out of our portfolio. We separated these stores out between
+
+18
+00:08:30,000 --> 00:08:59,780
+and non-comp stores which helps us to evaluate their performance post-re-fresh. Of our approximately 900 comp stores that we set out to transform, we've completed 134 stores and of our approximately 150 non-comp stores, we've substantially completed 69. As we move forward with expanding this program across our base, we will continue to prioritize markets that we expect will drive the largest benefit to our sales performance and our approach
+
+19
+00:09:00,000 --> 00:09:29,980
+measured in order to keep sales disruption to a minimum. Through the end of this fiscal year, we're focusing on finalizing the transformation of our recently acquired California stores while starting the transformation of approximately 80 more stores that will be completed in Q1 of FY21. Moving on to the performance of the stores we've completed so far to help provide some additional granularity. We separated out how rebranded stores have performed versus the stores that have just been
+
+20
+00:09:30,000 --> 00:09:59,980
+and re-image. Importantly, this data only includes comp stores that have had a full quarter of performance following the completion of their transformation. This is how we will speak to this performance, excuse me, of our transform stores moving forward. As you can see in in line with our expectations, we see a significant sales lift when we re-brand stores. This shift optimizes a brand awareness and increases our tire sales
+
+21
+00:10:00,000 --> 00:10:29,980
+without sacrificing our service revenues. The stores that had been re-embed were slightly down as these are located in our northern markets, which were impacted by the mild weather conditions I mentioned earlier. We believe this performance clearly highlights the strong opportunity we have and the benefits become with a streamlined brand portfolio. The 74 stores that we recently completed and are not included in this calculation, given they have not had a full quarter post-transferment.
+
+22
+00:10:30,580 --> 00:10:59,980
+but we are still, we are seeing early signs of strength to these stores and are pleased with results. While we still have a while to go to roll this program out to our entire base, the sustained performance we've seen at the stores that have completed the transformation today underscores the impact of this important initiative. Turning to slide six, and the remainder of urban road forward initiatives, I'd like to focus my discussion on the initiatives that are top priority, which we've
+
+23
+00:11:00,000 --> 00:11:29,920
+we will be able to be critical to supporting our broader strategy. In a third order, we began modernizing our store IT infrastructure at all of our approximately 1,300 locations. This new infrastructure enables state-of-the-art technology, including our new digital phone and texting system, which is a major step towards improving the overall customer experience. This system will allow us to better track customer execution, drive in a more consistent phone strategy
+
+24
+00:11:30,000 --> 00:11:59,820
+and improved in version. Our store infrastructure modernization will be completed by the end of the first quarter of fiscal 2021, allowing us to leverage our new phone system, which will be critical to driving traffic to our stores. Another priority for us is the optimization of our tire category management. We are on track and by the end of this fiscal year, we expect our new pricing software will be operational. We believe this will be critical to driving long-term margin expansion
+
+25
+00:12:00,000 --> 00:12:29,980
+by providing improved visibility into demand dynamics, allowing us to better refine our assortment and execute our strategy to become the number one destination for tires at any price point. Finally, we are right on track to roll out our cloud-based or scheduling model pilot by year in. Gating real-time visibility into our labor model via the cloud will help us be more effective and strategic, ensuring we are not understaffed in losing sales or overstaffed when there is a lack of
+
+26
+00:12:32,720 --> 00:12:59,980
+We have rolled out the Monroe University program to all of our teammates in our continued to expand and enhance the course content. We have also implemented mandatory onboard training to ensure that everyone who joins our team is trained on our Monroe Playbook operating procedures in order to provide a quality five-star experience to our customers. Moving on to slide 7, while we are very focused on the rollout of Monroe Forward, acquisition of the
+
+27
+00:13:00,000 --> 00:13:29,720
+remain a cornerstone of our gross strategy. During the quarter, we closed the previously announced acquisitions of three companies, one with 14 locations in Las Vegas Nevada and four in Boise, Idaho, as well as two companies that include nine stores in Northern California, further solidifying our growing position in the Western United States. Our presence in this region allows us to better service national accounts as well as benefit from the high concentration of vehicles in this market and the potential
+
+28
+00:13:30,000 --> 00:13:59,980
+long-term consumer shift to right sharing. The acquisition in the Van and I know, which our new states to Monroe, is expected to add approximately 20 million in annualized sales, represented sales mix of 75% service and 25% tires. The acquisitions in California are expected to add approximately 25 million in annualized sales, represented sales mix of 55% service and 45% tires. These acquisitions are expected to be deluded to deliver
+
+29
+00:14:07,120 --> 00:14:29,980
+and the last two months of the year.
+
+30
+00:14:30,000 --> 00:14:59,980
+from five to 40 stores, which we believe will allow us to maintain our leadership position in the markets we serve while continuing to expand our geographic footprint into attractive and underserved regions. Further, by continuing to execute our Monroe Forward initiatives, including our new brand standards and operating procedures, we expect to integrate our new acquisitions more effectively and efficiently. Lastly, we open one green fill location during third quarter, bringing our total
+
+31
+00:15:00,000 --> 00:15:29,880
+total range bill store opening the 7 in fiscal 2020. In conclusion, we are confident we are on the right track to drive future success in our business. We are in the early innings of a significant company transformation that will result in a platform capable of delivering sustainable long-term growth. We are not there yet nor do we expect our results to be linear as we move through the transformation. But we are committed to driving the necessary changes to improve our business, making
+
+32
+00:15:30,000 --> 00:15:59,800
+appropriate course corrections when necessary and executing well against the areas within our control. I'd like to thank the entire team at Monroe for their exceptional work as we execute this strategy as well as our customers and shareholders for their continued support. With that, I'll turn the call over to our Executive Vice President, Chief Financial Officer and Treasurer, Brian D. Embrozier, who will provide additional detail on our third quarter financial performance and fiscal 2020 outlook. Thank you, Brett.
+
+33
+00:16:00,000 --> 00:16:29,320
+Good morning everyone. Turning to slide eight in our performance during the quarter. Sales increased 6.2% year over year to $329.3 million. Driven by sales from new stores of $22.7 million, including $20.7 million from recent acquisition. Partially offset by a decrease in sales from closed stores of approximately $0.8 million. Same-store sales in the quarter were down 0.9% year over year.
+
+34
+00:16:30,000 --> 00:16:59,840
+The third quarter of fiscal 2020 had 89 selling days in line with the previous year period. Rose margin decreased 20 basis points to 37.8% in the third quarter of fiscal 2020 from 38% in the prior year period. This decrease was partially due to an increase in distribution and occupancy costs as the percentage of sales as we lost leverage on these largely fixed costs with lower comparable store sales. However, as Brett
+
+35
+00:17:00,000 --> 00:17:29,980
+We saw improvements in our variable margin driven by lower material cost as a percentage of sales. Operating expenses for the quarter increased $5.5 million to $92.8 million or $28.2% of sales is compared with $87.3 million or $28.1% of sales for the prior year period. The year-over-year dollar increase includes expenses from 103 net new stores. Our operating income for
+
+36
+00:17:30,000 --> 00:17:59,980
+the third quarter was $31.6 million, which increased by 2.8% as compared to operating income of $30.7 million for the same quarter last year and decreased as a percentage of sales from 9.9% to 9.6%. Not interest expense for the third quarter increased $0.2 million to $7 million as compared to $6.8 million in the same period last year. The weighted average debt outstanding for the
+
+37
+00:18:00,000 --> 00:18:29,780
+the third quarter of fiscal 2020 increased by approximately $112 million is compared to the prior year period. The increase is primarily related to an increase in financing lease debt recorded in connection with our fiscal 2020 acquisitions in Greenfield expansion, as well as an increase in debt outstanding under our revolving credit facility to fund the purchase of our acquisition. The weighted average interest rate for the third quarter decreased by approximately 140 basis points
+
+38
+00:18:30,000 --> 00:18:59,480
+over year due to lower libor and prime interest rates as well as lower bar in rates associated with new leases. Our effective tax rate was 24.1% for the third quarter compared to 15.3% for the same period last year. The year-over-year increase is primarily due to a one-time income tax benefit adjustment we realized in the prior year related to a retroactive accounting method change, which was related to certain deductions that the IRS
+
+39
+00:19:05,980 --> 00:19:29,980
+during the third quarter was $18.9 million compared to $20.5 million in the prior year period. Deluted earnings per share for the third quarter of fiscal 2020 were 56 cents compared to deluded earnings per share of 61 cents in the third quarter of fiscal 2019. Adjusted deluded earnings per share which is a non-gap measure for the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of the third quarter of
+
+40
+00:19:30,000 --> 00:19:59,420
+for the third quarter of fiscal 2020 was 60 cents, which excludes from diluted earnings per share three cents of costs related to Monroe Forward initiatives and one-cent of costs related to acquisition due diligence and integration. This compares to adjusted diluted earnings per share of 57 cents in the third quarter of fiscal 2019, which excluded one-cent of costs related to Monroe Forward initiatives, one-cent of non-recurring corporate and field management realignment costs,
+
+41
+00:20:00,000 --> 00:20:29,920
+and six cents benefit from the one-time income tax adjustment. For more information on this non-GAAT measure, please see the reconciliation of adjusted deluded earnings per share to deluded earnings per share in our earnings release. Lastly, we open one greenfield location during the third quarter. As a reminder, greenfield stores include new construction, as well as the acquisition of one-to-four-store operation. Greenfield locations on average are expected to add approximately $1 million each
+
+42
+00:20:30,000 --> 00:20:59,900
+and annual sales. As of December 28, 2019, the company had 1,289 company operated stores in 99 franchise locations as compared with 1,186 company operated stores in 99 franchise locations as of December 29, 2018. During the third quarter, we added 27 company operated stores and closed none. Turning to slide 9, we continue to maintain our
+
+43
+00:21:00,000 --> 00:21:29,980
+to capital allocation as we execute our growth strategy. Our capital expenditures were $42.2 million in the first nine months of fiscal 2020, of which approximately $18 million was related to investment in our Monroe Forward Initiative. We are pleased with the progress of our Monroe Forward Strategy and we continue to expect an incremental $75 million in capital expenditures above our normal run rate over five years to support investments in the
+
+44
+00:21:30,000 --> 00:21:59,980
+story image and technology. Additionally, a creative acquisition support our growth strategy. During the first nine months of the year, we spent approximately $104 million on acquisitions, including one to four store acquisitions completed as part of our Greenfield expansion strategy. As Brett mentioned, acquisitions announced and completed in fiscal 2020 collectively represent and expected $120 million in annual ICS.
+
+45
+00:22:00,000 --> 00:22:29,560
+I'd like to provide some additional clarity here. The $120 million in sales represents the expected run rate for these stores once they have been fully integrated, which as we've stated in the past is usually in year three post-to-equipment. During years one and two following the acquisition, we typically see a step down in sales given the process of onboarding new stores to our model. Moving on, we continue to be committed to returning capital to our shareholders to our dividend program.
+
+46
+00:22:30,000 --> 00:22:59,640
+and paid approximately $22 million in dividends in the first nine months of fiscal 2020. Finally, we remain focused on maintaining a solid balance sheet with ample flexibility to support our strategic growth initiative. We entered the third quarter with strong leverage ratios and have ample room under our financial covenant. We generated approximately $125 million of cash flow from operating activities during the first nine months of fiscal 2020 and debt under our revolving credit facility
+
+47
+00:23:00,000 --> 00:23:29,980
+by approximately $59 million. Now, turning to our outlook for fiscal 2020 on slide 10. We have updated our fiscal 2020 Comparable Store Sales Guidance range to a decrease of 1% to flat to reflect the impact of our year-to-day performance. Based on the updated Comparable Store Sales Guidance and the contribution from recently closed acquisition, we now anticipate fiscal 2020 sales to be in the range of 1,272
+
+48
+00:23:31,440 --> 00:23:59,980
+$1.290 million in increase of 6.2% to 7.5% as compared to fiscal 2019 sales. This compares to the previous sales guidance range of $1.295 million to $1.315 million. Our guidance assumes relatively stable overall tire and oil costs for the balance of fiscal 2020. Given the impact of our year-to-day performance, we expect fiscal 2020
+
+49
+00:24:01,820 --> 00:24:29,760
+to be in the range of $2.25 to $2.35, representing a decline of 5.1% to 0.8% year-over-year compared to $2.37 in fiscal 2019. This compares to the previous guidance of $2.45 to $2.55. On an adjusted basis, which is a non-gap measure, the company expects diluted earnings per share to be in the range of $2.
+
+50
+00:24:30,000 --> 00:24:59,980
+and $35 to $2.45. Representing a decline of 1.7% to growth of 2.5%, which excludes from diluted earnings per share, Monroe Ford Initiative Costs, and Acquisition Due Diligence and Integration Costs. This compares to adjusted diluted earnings per share of $2.39 since fiscal 2019, which excluded Monroe Ford Initiative Costs, non-recurring corporate and field management realignment costs, acquisition due diluted
+
+51
+00:25:00,000 --> 00:25:29,980
+and integration costs and the benefit from the one-time income tax adjustment. Acquisitions announced and completed in fiscal 2020 are expected to be diluted to earnings-perch-diluted chair during the year. At the midpoint of our guidance range, we expect an operating margin of approximately 10.2 percent interest expense to be approximately $29 million depreciation and amortization to be approximately $65 million in EBITDA to be approximately $196 million
+
+52
+00:25:30,940 --> 00:25:59,820
+We expect capital expenditures to be approximately $60 million this year. This guidance reflects an effective tax rate of approximately 23.5% and is based on 34 million diluted weighted average shares outstanding. As always, our guidance does not assume any future acquisitions or greenfield store openings. I'll now turn the call over to Brut to provide some closing remarks before we move to Q&A. Thanks Brian. We are making solid strides in the execution of our Monroe Poll which
+
+53
+00:26:00,000 --> 00:26:28,940
+in particular our store rebrand and re-image initiative. The strong results of the locations that have completed this transformation underscore our confidence in this initiative. The store rebrand and re-image program is further supported by our technological investments which we believe will help drive long-term margin expansion. In summary, we remain committed to driving the necessary changes to improve our business, making the appropriate course corrections when necessary, and executing well against the areas within our control.
+
+54
+00:26:38,580 --> 00:26:59,980
+Thank you. At this time, we will be conducting a question and answer session. If you would like to ask a question, please press star one on your telephone keypad. A confirmation tone will indicate your line is in the question queue. You may press star two if you would like to remove your question from the queue. For participants using speaker equipment, it may be necessary to pick up your handset before pressing the keypad.
+
+55
+00:27:00,000 --> 00:27:29,980
+the star keys. Once again, that is star one to register questions at this time. Our first question is coming from Brian Nagel of Oppenheimer. Please go ahead. Good morning. Morning, Brian. So I want to focus and I apologize for focusing on the weather here. But I do just want to dive a little deeper into sales trends in the quarter. So, Brad, you mentioned, I think Brian did you do too on your prepared comments. You made some comment, you know, commentary suggestions
+
+56
+00:27:30,980 --> 00:27:59,980
+to the degree to which weather impacted the business. I was wondering if you could scroll down a little further and say, you know, what that negative point nine comp would have been had the weather cooperated and some of the other metrics you're seeing that really suggests the underlying business is trending better than what we saw in the weather affected fiscal Q3. Yeah, I'll take the first part and I'll let Brian take the second part of the question, Brian. When we look at the performance in the course of the year,
+
+57
+00:28:00,000 --> 00:28:29,740
+as we talked about our northern markets certainly under form the southern markets and give you a little more granularity on that. Certainly our stores up in the northeast and the Midwest were where you would expect to have more exposure to weather conditions like it had in the northeast certainly under perform. I think it's difficult to say what we would have done. Certainly I think we were expecting positive comps in the quarter. Our internal
+
+58
+00:28:30,520 --> 00:28:59,900
+expectations were being closer to plus one plus one and a half. Assuming normalized weather conditions that we have seen in the past. We felt really good coming out of October, November given the strength of last year's performance that we were comping against and didn't get the cooperation from the weather in December that we were certainly expecting. As I made the comments in my fair remarks, we certainly don't like talking about the weather
+
+59
+00:29:00,000 --> 00:29:29,320
+Brian, but we can't ignore the fact that when 50% of our business is tires and we have a high concentration of stores in the Northeast and Midwest, we are going to have outsized exposure to our account performance. Brian, would you mind maybe restating the second part of your question? Well, I think I think you've covered, right, maybe I'll just follow a follow a question if I could. So the guide, the adjusted guidance that you mentioned
+
+60
+00:29:30,000 --> 00:29:59,980
+So in January, you were, I think, a negative four. Now, if I'm doing the math, it looks as though the adjusted guidance suggests some type of pick-up that in business in February and March. I guess the first question is that assumption correct. And then the following question is, I know we've seen this before with your business, but what point does, because we have potentially a long time in the winter, the weather could still come, but is there a point at which in the quarter where the
+
+61
+00:30:00,000 --> 00:30:29,980
+whether it just comes too late. Yeah, so Brian, your assumption is correct regarding the implied comp. So if you think about Q4 at the midpoint of let's say, down point five, for the full year, down point five, that implies Q4 of down two, which would be about February and March being down one in order to get to that down two. So that's the dynamic at the midpoint. So there is an expectation of a
+
+62
+00:30:30,000 --> 00:30:59,980
+of a pickup in February and March. And Brian, maybe just to comment on the second part, as we get deeper into the fourth quarter, our fourth quarter, the second half of the quarter in particular, I think we've become less sensitive to the weather as you transition out of, say, pure winter conditions into spring. Certainly, I think, you know, the later in the quarter, you get snowfall, certainly doesn't have the same impact on
+
+63
+00:31:00,000 --> 00:31:29,960
+the entire demand like you would find in our business if we got snowfall in October or November. Consumers are pretty frifty with their money and I believe you get snowfall late in the season. They have a tendency to forego that purchase and push it out till next season in particular. The other thing to call out as well is you look at our historic performance of the company. December and January have always been the most volatile months that we had
+
+64
+00:31:30,000 --> 00:31:59,840
+content with. And I think what we've seen in fast performance here, friends coming out of December January don't necessarily reflect what you see in the spring month. So given the mild December January heading into the balance of the quarter, we feel pretty good about the guidance range we've provided. As Brian said, our mid-point assumes that on the low end of our Comp-Stale guidance that assumes run rate coming out of January, which we certainly believe we're going to be
+
+65
+00:32:00,000 --> 00:32:28,520
+better than that as we roll into FY21. I appreciate all the colors. Thank you. Thanks, Grant. Thank you. Our next question is coming from Jonathan Lemers, the PMO Capital Market. Please go ahead. Thanks. Fred, looking at your slide on the store rebranding. The 18% performance of the rebranded stores, I think it's good.
+
+66
+00:32:30,000 --> 00:32:37,440
+I'm curious from your analytic model, how many years should it take a rebranded door to reach projected run rate sales?
+
+67
+00:33:00,160 --> 00:33:29,860
+and if we've seen a call of double digits comp improvement off of that base, you can get to implied number certainly on how fast or how long it would take to ramp to the full maturity, equally average sales performance of our tie brand of stores. And that's one of things that's encouraging about the strategy for us, so it's not that it's just the one time step up and sales. This creates the opportunity to create multiple years
+
+68
+00:33:30,000 --> 00:33:59,760
+of sustainable growth as our brand and our positioning, our brand related tires starts to mature. Keep my entire purchase cycle with consumers as anywhere from two to four years. So if we rebrand right before a consumer made that decision to buy tires, we won't be relevant necessarily that consumer for two to three years out. So to put that on a timeline, I think you're looking at three to five years to certainly mature out to average sales
+
+69
+00:34:00,000 --> 00:34:29,880
+requirements of the tire brand and store. Okay, so just to circle up on that for the, for as we're rebranding, there's nothing about their market. Like you would expect that those stores would have sales comparable to your existing tire brand stores of the 1.2 million. Is that correct? Yeah, as a general statement, that's correct. I think certainly you're going to have markets that will exceed the average and you'll have
+
+70
+00:34:30,000 --> 00:34:59,340
+some markets that will be lower than that. And that's part of the choices that we make using the analytic model. But on average, as we look across, I'll say the opportunity stores that be in the $5.55, I think we feel very comfortable on average that we can reach the full potential of the 1.2 over time as they mature. Thanks. Switching gears, Brian, how much of a headwind to that
+
+71
+00:35:00,000 --> 00:35:29,980
+from acquisition were the conversions of the 42 California stores this quarter. Yeah, I mean, we had some disruption there. I would say, we haven't really quantified that from a sales standpoint, but that's a great point, Jonathan, in that we have immediately put the new stores that we acquire on the Monroe Playbook, and then shortly thereafter, in this case, about six months.
+
+72
+00:35:30,000 --> 00:35:59,600
+get the re-image in-store grandstanders in place. So those in Q3, the 42 California stores went through that and they're substantially through that as of the end of Q3. So we haven't quantified it, but it certainly had some impact on their sales performance in the quarter. Okay. And that 1.8 million charge from Enroll Forward initiative this quarter.
+
+73
+00:36:00,000 --> 00:36:00,380
+that for.
+
+74
+00:36:30,500 --> 00:36:59,220
+that are not capital in terms of the actual work and construction done on the store. That's the first bucket. The second bucket is non-capital work that's actually done. We get into these stores and we identify non-capital repairs, demolition, as well as some of the fixed-verse replace items, for example, stripping a floor and redoing a floor versus installing a new floor.
+
+75
+00:37:00,000 --> 00:37:29,740
+things that make sense economically, but you get different treatment from expense versus capital four. So that's the second bucket. And the third is just right off of existing leaseholds in the stores, anything from counters to maybe some existing signage that was put off as part of an acquisition when we initially branded the stores over to a Monroe brand. Those are the three primary buckets that the Monroe Ford Initiative Costs consists of. Okay, thanks for your comments.
+
+76
+00:37:32,380 --> 00:37:59,040
+Thank you. Excuse me. Our next question is coming from Brett Jordan of Jeffries. Please go ahead. Hey, good morning guys. Welcome. Hey, back to slide five. I guess if we look at the 18% growth and rebranded stores, if we really sort of look at the comparable growth there, you know, ex the new product lines you're adding, how's the service comp against the service comp in those stores? Are you seeing, you know, a pickup as you change the brand?
+
+77
+00:38:00,180 --> 00:38:29,980
+Yeah, maybe just to clarify though, Brad, I think we're actually not adding any new products to the service menu. Right. Back to adding higher number or more. Yeah, it's just mix, right? So we even our service doors today sell tires. It's only 15% of their mix. So we're certainly seeing more outside growth in their tire sales. And we've had success in maintaining the rate of growth that we've seen on the service side, which has been part of the
+
+78
+00:38:30,000 --> 00:38:59,460
+of our thesis is hold on to the service business that we've enjoyed that's high margin. And then add to that more relevancy to the marketplace on tires and drive the growth through the tire category. I was thinking, we're all on both sides. Okay, I guess we look at the re-image. How does that compare to comparable service stores in the network that hadn't been re-imaged? I guess sort of looking at it again, sort of apples to apples, you know, against the old stores.
+
+79
+00:39:00,740 --> 00:39:29,900
+Yeah, I think if you can figure out what the stores were talking about there are the 30 stores of Rochester. I think the Rochester stores certainly have been performing quite well relative to what our expectations were on Reimage. We certainly didn't expect to see double-digit growth rates out of our Reimage store. We set out to do this initiative, but we were seeing more positive growth out of the stores up until the last quarter given the exposure that we've had to the weather in the north.
+
+80
+00:39:30,000 --> 00:39:59,980
+But compared to other stores, we're still pleased with what we're seeing from a customer service point of view and from a comp sale point of view relative to their peers facing similar, I would say, market backdrop from a weather point of view. Okay. Could you give us, I guess, sort of the spread between the Southern store comp and the Northern store comp? How did they get Delta? Was it? I mean, it was a couple hundred basis points of performance.
+
+81
+00:40:00,780 --> 00:40:29,300
+Okay, and I guess for housekeeping, could you give us the monthly? Yeah, so we were, one second here, Brett. We were down 1.2 in October, down 1.7 in November, and up 0.4 in December. Okay, and then one, just, this is, sorry, I had the question. On the supply chain side, I mean, just to throw the virus into it since that's popular these days, you guys do a lot of direct sourcing.
+
+82
+00:40:30,040 --> 00:40:59,200
+the White Fox product at a China. Do you see any impact on supply chain from what's going on? We haven't seen any to this point, Brett. We're obviously working through contingency plans, which we have had to develop actually related to the tariff issues. So we feel pretty confident that through the network of the multiple supply points, we'll be able to overcome any particular issues coming from the virus.
+
+83
+00:41:02,880 --> 00:41:29,980
+I'm sorry, break. Go ahead. I said no. I was joking. I said I'd get my first virus question in there. All right. Thanks a lot, guys. Okay. Thanks. Thank you. Our next question is coming from Rick Nelson of Stevens. Please go ahead. Thanks. Good morning. Good morning. Follow up on the weather last year. I think December 2nd
+
+84
+00:41:30,000 --> 00:41:59,860
+I think, Janie, where are you also pointed to mild winter weather? Do you think this here was incrementally worse than the prior year? I think if you look at analyst reports that we've seen talking about, I guess, the impact that the mild winter has had on not only our category but other retail. The data would indicate that this has been more mild, certainly versus
+
+85
+00:42:00,000 --> 00:42:29,600
+last year. I think we look at precipitation, which is very important for us in the form of snow with our tire business. Certainly it's been a much more mild winter this year relative to last year. 10th, and perhaps any update on your partnership with Amazon. What you're seeing there on the install side and how you think your tire price is
+
+86
+00:42:30,000 --> 00:42:59,980
+compared to the areas and the entire category overall. I'm curious about what happened with units in the period and market check. Yeah, so we'll start with units. We're down to average showing price was up one for the for the quarter. How that compares we don't have a lot of syndicated data course
+
+87
+00:43:00,000 --> 00:43:29,020
+we can look to and be definitive on that. We lean on, I guess, our channel checks and information from our tire manufacturers that have good visibility across multiple brands and feels like similar to other companies that have exposure to the Northeast, to the degree that we do feel like we are probably in line with what we picked up through suppliers and others. As relates to Amazon, I think we're still
+
+88
+00:43:30,000 --> 00:43:59,840
+Please, with our relationship with them, as well as other online tire retailers, we will eventually expand the relationship and FY21 to include all stores. We talked about last quarter. Priority has been what I mentioned on today's call, completing the tire category management pricing tool, as well as the labor scheduling tool that are just for our organization on a higher priority at this stage than expanding.
+
+89
+00:44:00,000 --> 00:44:29,140
+but we are committed to expanding that relationship going forward. Related tire pricing, as you know, REC, the Minotaur category is very complicated. Yeah, you know, over 30,000 SKUs that you need to manage effectively across multiple markets. And one of the reasons why we've invested in the tire category management tool is to do a couple of things. One is to give us much better visibility into demand dynamics, defined by elasticity, down to a SKU level.
+
+90
+00:44:30,000 --> 00:44:58,200
+and by having that visibility, it's going to create much more granular approach that we're going to use for pricing. It'll allow us to price at the skew level in our industry with the intent being strike that right balance between driving the right price to drive unit volume while preserving and expanding our entire margins through right mix at right price. I'm encouraged. We're in pilot form of that now.
+
+91
+00:45:00,000 --> 00:45:19,240
+operational by Q1 of next year. The role out of that's pretty small in scale because we control our price in centrally. So small team of people will be trained up on using that system. But between now and Q1 will be testing in parallel to make sure that we're confident with the results that we're seeing from the system.
+
+92
+00:45:31,740 --> 00:45:59,980
+Please press star one on your telephone keypad. Our next question is coming from Stephanie Benjamin of Sun Trust, Robinson, and I'm free. Please go ahead. Hi, good morning. Thank you for the question. Morning. I wanted to go back. I know in the prior quarter, when you started rolling out some of these story freshes, you called out a hit or headwind to comp during that quarter, really just from distraction. It makes sense if you're in there kind of reworking and re-bancing the story.
+
+93
+00:46:00,000 --> 00:46:29,980
+I believe you said it was about a 70 basis to find hit last quarter. Did you quantify that this quarter or is there a way for you to kind of break that out or just whether overshadowed that? Yeah, I think we said last quarter, Stephanie, that we walked everyone kind of through the seven step process and talked about how we were retooling it to take a lot of that work or almost all that work off of the store team. So we were able to effectively do that.
+
+94
+00:46:30,000 --> 00:46:59,980
+that in Q3. We didn't expect that we were going to have to talk about a headwind and we really don't have to in terms of from disruption related to the story image. I think the California stores on the West Coast maybe saw a little bit more in disruption just because we did put a little bit more on them based on their proximity to our core resources that are doing the re-image but for the 74 comp stores those were largely, I would say, undistrupted.
+
+95
+00:47:02,360 --> 00:47:29,440
+Great. And then just follow up when we look at the tire category in general, what are you seeing from this over in the inflationary environment? I know it was inflationary earlier this year kind of receiving how you saw it during the quarter and the expectation going forward as well. Yes, Stephanie, would you look at, if we go back to you two, one of the things we commented on was just we saw some inflationary pricing on,
+
+96
+00:47:30,000 --> 00:47:59,980
+to the top end of the product category with more premium brands. And the first part of the second quarter, we didn't see a lot of movement on the low end brands, if you will, opening price point brands. We saw that change exiting Q2 and into Q3. And I think as you saw, we made the comments in our prepared remarks, we certainly feel better about pricing moving up across all price points relative to that point in Q2.
+
+97
+00:48:00,000 --> 00:48:29,840
+I think our expectation for Q4 is pretty stable environment around pricing. We don't expect meaningful material changes in the next quarter. We're very focused now on now optimizing our internal pricing relative to the market, leveraging the category management pricing to what we talked about. Great. And then just lastly for me, a more high level. We think through the
+
+98
+00:48:32,340 --> 00:48:59,980
+is that your service stores? Does that just by nature put you a little bit more successful to change the weather on the annual basis to your point you said on the call that it is the tire category that if it's a more mild weather or you don't really see the volume during that period. So does this mean that in these conversations going forward weather could have a larger impact on the
+
+99
+00:49:00,000 --> 00:49:28,880
+similar to what we saw this year that may be in prior years. So maybe your thoughts on that at this high level would be great. Thanks so much. Yeah, thanks, Stephanie. I think, strategically, I would start with this. They are strategy of Nero's. We like the business model at our stores that has a very focused menu that's focused on tires and full service. I think you're not going to see us migrate to a tire only category as a broad sweeping strategy for all the reasons you just mentioned.
+
+100
+00:49:30,160 --> 00:49:59,820
+and the services. We like being very relevant on frequently purchased items like scheduled maintenance for cars and certainly breaks another undercar services. I think as we increase our total business, certainly we're going to pick up a little more exposure to tires as we convert more stores in the north. I think to that. However, I think our broader company strategy is diversifier store footprint. More into the south.
+
+101
+00:50:00,000 --> 00:50:29,700
+and out west and certainly in those regions of the country you don't see I think a level of volatility that comes with the tire of business like you would find in the Northeast and Midwestern markets. Great, that's everything for me. I appreciate it. Thanks, Stephanie. Thank you. Our next question is coming from Scott Stemper of CL King. Please go ahead.
+
+102
+00:50:52,620 --> 00:50:57,240
+Good morning and thanks for taking my questions.
+
+103
+00:51:00,000 --> 00:51:28,980
+for us to get to that point where whether it could be a headwind, but it's not going to be a determinant, whether you're positive, negative, from a constant point. I think given our exposure to the Northeast, as long as our store concentration is heavy in the Midwest, the Northeast, inherent in that, as we pick up exposure, I think, to weather. Obviously, don't like to talk about it as a guy, as you said. Our strategy is diversified footprint.
+
+104
+00:51:30,000 --> 00:51:59,920
+continue to grow down south and that's reflected by our acquisitions. We continue to build out Florida and have expanded now into Louisiana and Tennessee and certainly out less is reflected of that desire to create more or less volatility in our business due to this for footprint. Now in our course toward markets, we don't accept internally the volatility in our business and we're invested in technology
+
+105
+00:52:00,000 --> 00:52:25,340
+as we talked about to help us better execute in stores through better trained people. Exciting better on the phones with our phone upgrade that we're currently doing. All of the initiatives that have been rolled forward are designed to drive performance in our stores regardless of weather. So I think we'll help neutralize some of the impact that we see from the volatility that comes with snow and colder temperatures.
+
+106
+00:52:31,160 --> 00:52:56,580
+I know that there are certain things like tires that will see an immediate impact from weather but more on the side of mechanical parts. Typically you could see an impact from warmer weather or colder weather. A few quarters down the road is there a chance that we could see an extended negative impact on the mechanical parts side in the next couple of quarters. That's all I have. Thanks.
+
+107
+00:53:00,000 --> 00:53:27,820
+We commented in the quarter, a brakes were down 3% in the quarter. Certainly we're up against strong conflict last year, but also I would say we do sell a fair share of brake services through tires. Because if you take the consumer tires off their vehicle gives you the chance to inspect their wheels, their brakes. And we do see some nice demand for conversion from tires in the brakes as a result of that. It relates to the downstream effect.
+
+108
+00:53:30,000 --> 00:53:59,780
+more harsh winners of a tendency to tear up things on the vehicles. However, I will say one benefit of having a more mild winner is usually that leads to spring coming sooner. It all puts up a window, I think, for an extended spring selling season. So, look, we felt, feel like we're well positioned. I think coming out of the winter, given our strength in how we perform historically in the service categories, given the emphasis
+
+109
+00:54:00,000 --> 00:54:29,520
+we place some good, better best packages in store. I think we feel confident that we'll be well positioned going into the spring challenge season. Got it. That's all I have. Thanks. Thanks, Scott. Thank you. At this time, I would like to turn the floor back over to management for closing comments. Thank you for joining us today and for your continued interest in support of Monroe. We believe we are well positioned to execute our strategy and drive long-term value for our shareholders.
+
+110
+00:54:30,000 --> 00:54:43,360
+We look forward to updating you on our progress next quarter. Have a great day. Ladies and gentlemen, thank you for your participation. This concludes today's event. May disconnect your lines at this time and have a wonderful day.

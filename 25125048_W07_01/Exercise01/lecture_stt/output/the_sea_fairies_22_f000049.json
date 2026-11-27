@@ -1,0 +1,124 @@
+{
+  "version": "1.0",
+  "total_segments": 1,
+  "segments": [
+    {
+      "id": 1,
+      "start_time": 0.14,
+      "end_time": 5.04,
+      "duration": 4.9,
+      "text": "Cat and Bill picked up the ores and slowly headed the boat toward the mouth of the cave.",
+      "confidence": -0.287,
+      "words": [
+        {
+          "word": "Cat",
+          "start": 0.14,
+          "end": 0.76,
+          "probability": 0.495
+        },
+        {
+          "word": "and",
+          "start": 0.76,
+          "end": 0.9,
+          "probability": 0.451
+        },
+        {
+          "word": "Bill",
+          "start": 0.9,
+          "end": 1.12,
+          "probability": 0.95
+        },
+        {
+          "word": "picked",
+          "start": 1.12,
+          "end": 1.36,
+          "probability": 0.973
+        },
+        {
+          "word": "up",
+          "start": 1.36,
+          "end": 1.66,
+          "probability": 0.968
+        },
+        {
+          "word": "the",
+          "start": 1.66,
+          "end": 1.86,
+          "probability": 0.991
+        },
+        {
+          "word": "ores",
+          "start": 1.86,
+          "end": 2.16,
+          "probability": 0.357
+        },
+        {
+          "word": "and",
+          "start": 2.16,
+          "end": 2.5,
+          "probability": 0.885
+        },
+        {
+          "word": "slowly",
+          "start": 2.5,
+          "end": 2.84,
+          "probability": 0.99
+        },
+        {
+          "word": "headed",
+          "start": 2.84,
+          "end": 3.2,
+          "probability": 0.989
+        },
+        {
+          "word": "the",
+          "start": 3.2,
+          "end": 3.44,
+          "probability": 0.94
+        },
+        {
+          "word": "boat",
+          "start": 3.44,
+          "end": 3.64,
+          "probability": 0.988
+        },
+        {
+          "word": "toward",
+          "start": 3.64,
+          "end": 3.9,
+          "probability": 0.964
+        },
+        {
+          "word": "the",
+          "start": 3.9,
+          "end": 4.08,
+          "probability": 0.996
+        },
+        {
+          "word": "mouth",
+          "start": 4.08,
+          "end": 4.26,
+          "probability": 0.918
+        },
+        {
+          "word": "of",
+          "start": 4.26,
+          "end": 4.54,
+          "probability": 0.998
+        },
+        {
+          "word": "the",
+          "start": 4.54,
+          "end": 4.68,
+          "probability": 0.991
+        },
+        {
+          "word": "cave.",
+          "start": 4.68,
+          "end": 5.04,
+          "probability": 0.77
+        }
+      ]
+    }
+  ]
+}
